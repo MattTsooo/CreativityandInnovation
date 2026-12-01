@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>捎话 Shāohuà</title>
-<meta name="description" content="捎话 (Shāohuà) is a one-button watch that sends your voice to your family. Made to be easy.">
-<meta property="og:title" content="捎话 Shāohuà">
-<meta property="og:description" content="捎话 (Shāohuà) is a one-button watch that sends your voice to your family. Made to be easy.">
+<title>说话 Shuōhuà</title>
+<meta name="description" content="说话 (Shuōhuà) is a one-button watch for parents and grandparents: they press once and talk, you hear their voice and can answer back. Made to be easy.">
+<meta property="og:title" content="说话 Shuōhuà">
+<meta property="og:description" content="说话 (Shuōhuà) is a one-button watch for parents and grandparents: they press once and talk, you hear their voice and can answer back. Made to be easy.">
 <meta property="og:image" content="images/watch-relay.png">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -20,6 +20,8 @@
 
 @font-face { font-family: "Wenkai"; font-display: block; unicode-range: U+634E; src: url(data:font/woff2;base64,d09GMgABAAAAAAPMABEAAAAABxgAAAN0AAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBw8BmAqSAA0EQgKgyyDBQE2AiQDBgsGAAQgBYQeByAXJBgGG8IFKC4HbGM4VmPpo3SmyIQrHftQ3HJycqHR+Kyb8fDPOr77ZuYDXjgriTodruskNDNkIrPK/sNce3+IiCQxSbt4rGJm0bVDJUFiU3Ob6nW4H8lU0zZErJGpAZ1cUXDBVNoy+bXIYi5bLa5TBrU/ET/+R07VnnhTK/54iSpQsFpT+geou5daWmYw4PvAH9BoPhwxzbzY7/0XdIzinZk1k6Q3EKAYQIAEIQQK6TKCh4THpoIiCvwfEKCQpyjcNA8svxaWw7piUlUKYDWQi62ZNFQVuUF4lj7F3jWQbGcKkNHYHfPgDVtQkogBiuQbNGZGRAal8+PnHUXOPLJ80gMJIJ4mN0E7FAIgNvIaF6xOQAqqoaijGEMw6yRYPI5/Yx25igBkImZZxG0ykAsO4C7yaZA7TBRTkLNfbGB7dmw/sr6PbdzVyNk7T7ffHElmM6anTmxXn2vs2iaDThlwGhkjQY+uELfZiSl9uk9ys7PY2im1//IOXk4p0zGbloPZc5xp71J/nrRv2zw3e/h0awQvL447MnbhZG6Lofn8eWzjnnrJku/2OfJhasGh6MgrY3iV7ohmTJcZfyWo76BmZS63oXS39lCdmOznFMzHeV0VhLqiElImR/riPz/f0+riUgJT4sxPoZzLVudDfY0BDEloPHhQZHnRpbtKdQQhW1srBc0PbIo2KSmKV/gpWshmW8rSV+eSTHPZ/7e90pdyc9EyNHZdcaLoR/8eblFW9gwJFNjkVpordq46xkvqRzWXMwfLEyqjlX1nu8ve13Vv4/AEeURo2xgRldT4tMvQv4aLas+ckzOZPRKh1kfKHQQBYgA6HYx+tbL4V9qWfsObgfdu3tP+f+mIJEg+BhCQnuCRftCemv4QVA6+ewkFDBI9cjML9VKebCjKpIBoB1owRDYMGYZ82DIinMN7UtTIiPGNileI040ZDHZy9nG1sbJ2B3i5eXk4jlM+QN1YyQhgxmvvzm6iXFxWNu7WHqacZk4OXPbeVl5c6vK7IwtHNRMbFjzpCpkb0F+Di3LN3qLLbXt0soVrhjTjkT+rk6tbwfGlk6O7l7+2c+MgopiuXN1SHN7d6FpYedibuHqX/OPKUUOLSuom9FsBDyevADfPYqomRH3Eqx9DLcQOfEO+zDTH7qKU93+82qMc/vBXv1HoWCA9RYhnZSwA) format("woff2"); }
 @font-face { font-family: "Wenkai"; font-display: block; unicode-range: U+8BDD; src: url(data:font/woff2;base64,d09GMgABAAAAAAOEABEAAAAABtgAAAMtAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBw8BmAqSAA0EQgKgmyCSwE2AiQDBgsGAAQgBYQeByAXJBgGG4gFUZQPRgrkZ4HjnEMUl4iWcLQUKqIHN/Ebzx+Nznpssd0ZD29j6Pt3VwQJKKuqGOOBJE7IpfFr/BTJKTcHpJbqVZgB3uGaXkroOXVMqopx9Mj5gTUbWGeDD5NeTlIy5vRUslghJHcG4sWpmnEeDY6NIYpAwEIJfsbkpMW9KKFeldYWWee9ghYLXEKobcNSeoC6IRuzTPe8gUA7IJCEEGg1IAetb67PEFKgVgACraaN+Vcswhc2p0D5ktIlIDcIRT6iiJ5niaJK/hzlG0hPkgTYw/44045JkFIDQjQbtX8wu6Hlu/tywxxTKc0xCATEpzSHESEBEI9rUoP1CRn9vILlPiNA6Q3u7mutCqIGAYTW77JPKOfhW+AZ/MJQJsIYR9XX9P5CnVOv2oyhooWVlUAfodhHEZnBErU2ZhQ5isUCUqFCbUZRDyAWF04fFyIzTM7EdU1FAw3pjGNDgbhvrog5gEifEAjE7KKF9GqGYKQXfeQR6ZalRZmgmoTR1QygBwCK2OLDyH8dDEnfWV/N8vF89+IgK2NOM8KdvsXmGTn2LcEEhtvP2nkZE4AWv0pLaEvD4eBN2gfAV/bHIBu3iUTNIwsSDkN/ISGa87fNUSQAI6/ODvrZ65DdDb06VlsLOThBVGKBddMUKOMfiMZc3D5Jk5mA46910B72tTAqWCaF7vR1oAIeGIDHZuKqiBBGt51GfGEFikBLfoggBtQMS/7zYjVjseJB00Aglv0/LTA5T85/I1byA+DL7wj4qj+3o1UH8m5mAM0SCPLLivygJZXfQARibj+rBSG55fOXK9eaHPGK0kKMgDs+tMcIn3TGJJ9NxexsWcU3mI9Hz2g0EK+sMZj+2CQCEYG1NbW11Ma5DmztbuYGK+K5hMkx1tAgkBAiF62OYdA0qH4JfjSs6XtvOLoViqQkrtU/NAnOOpSrrqg4+q32bAYZh0FgUy5CZLA50QE/qjrixxaU5te0BUfDp1uKGlfgyCDwkIpieyfZJ6uOXXHx2NKOn4q11LX1NOemJ5YoOndv+w+NgSr8DbKRzKu12Es067C27ujmf/eb9SfqfVPIr4Ewr9YJ) format("woff2"); }
+
+@font-face { font-family: "Wenkai"; font-display: block; unicode-range: U+4E0B; src: url(data:font/woff2;base64,d09GMgABAAAAAALQABEAAAAABgQAAAJ2AAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBw8BmAqSAA0EQgKgRiBHQE2AiQDBgsGAAQgBYQeByAXJBgGG9oEUZQMygSAnwd2w7IhDjPCC/tEdTRmBEQDShEEc/82m7wCoqpiJNuvCoiyQjNJ5rtcbPOZSai7j+AzSUvqFREryNtCJJ24mTYECsc2SiCwLJzUebxpLCrqUlpLbJ3/vegD/j2gvbpzhaqv3t1xeAOBooBAIoRAYVUNEJ27nt/QkoMsAwQKa26t7tOG0yLVBnq66JkAZgEiOltMvKq5ICyX3gsjJBuT4UAvLMdY42gAkiQfAilIqvfw3Y9o37dbTkznZ8gVjGpAQNxNoqaWAIjVmSQEwwlSlFUVmV9TE8iFg75Fsqyal3742ISwv1QJkIAcAo2ANgDkANGoN2v81sKFN5bffn5DkbxjRYrMO3Ei79Qp6+uOtyPv3r1t68vuZPv+t/yI9fr/cjpiw4G4sqFsifEFipbfvrN92fxJ18pF99Yf36zk5W4Fi29aV+7S2iqnJvdpsafYqKclCz6eO3xR28XeVild9NWn8vV0WUUgEO0N2jv+0bgSrb8XYjxKX8GT/86Bl4091ieb7kpeoKAEBOnBDOkrfdzSXQIAEOkrk10QSDRCgAAAQAEjVUWuEFET9OlQNGrSieLRgE41jJb1nB+dT+uY/UR+VeOkTnyBUsSkMyTQ2NDYCMdHE+jsb+cHkXg2EYitCQQ6U8KQkvBkPpfAUdDlBGf63B+V50RkovQVjuB4CL0ZVOjEodJvdRfxWVSyBNpKJQy+SByfojHuSeTJiC3G2a2YsKtBxQ3b9pNKp4RDFLmV8tm+6dqXKhIz+TxohDc2MxwtbhyJPOnqWolggYWvUI6liWtmlRDLahgriJLqN/+U/4tSN6maXkXImroJAAAA) format("woff2"); }
 
 :root {
   --paper: #fbfcfa; --ink: #17212a; --muted: #5b6670; --line: #dde4df;
@@ -62,21 +64,6 @@ figure { margin: 0; }
 .hero .cta a { font-weight: 700; text-decoration: none; }
 .hero .cta a::after { content: " ›"; }
 .kicker { margin: 0 0 16px; font-size: 17px; color: var(--green-deep); font-weight: 700; }
-
-.big { padding-block: 96px; text-align: center; }
-.big h2 { margin: 0 auto; font: 700 clamp(34px, 5vw, 56px)/1.08 var(--body); letter-spacing: -0.02em; max-width: 14em; text-wrap: balance; }
-.big p { margin: 20px auto 0; max-width: 32em; font-size: 21px; color: #2c3740; }
-
-.race { margin: 54px auto 0; max-width: 820px; text-align: left; display: grid; gap: 22px; }
-.lane-name { margin: 0 0 8px; font-weight: 700; font-size: 16px; }
-.lane-name small { font-weight: 400; color: var(--muted); margin-left: 8px; }
-.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); counter-reset: s; }
-.steps li { counter-increment: s; position: relative; min-height: 92px; margin-left: -1.5px; padding: 30px 10px 10px; border: 1.5px solid var(--grid); background: #fff; font-size: 15px; line-height: 1.3; }
-.steps li:first-child { margin-left: 0; }
-.steps li::before { content: counter(s); position: absolute; top: 7px; left: 10px; font-size: 13px; color: var(--muted); }
-.mine .steps li { background: var(--grid-pale); font-weight: 700; }
-.steps li.done { counter-increment: none; border: 0; background: none; color: var(--green-deep); font-weight: 700; padding: 30px 0 0 16px; }
-.steps li.done::before { content: none; }
 
 .feature { padding-block: 88px; }
 .feature.tint { background: var(--band); }
@@ -184,14 +171,6 @@ figure { margin: 0; }
 .demo-wrap { justify-self: center; min-width: 0; max-width: 100%; }
 @media (max-width: 900px) { .demo-wrap { justify-self: stretch; } .controls { max-width: 100%; justify-content: flex-start; } }
 
-/* race */
-.tally { color: var(--muted); font-weight: 400; margin-left: 8px; }
-.anim .race .steps li:not(.done) { background: #fff; color: #9aa39e; transition: background .25s, color .25s, border-color .25s; }
-.anim .race .steps li.lit { background: #fff6e8; color: var(--ink); border-color: #e6b973; }
-.anim .race .mine .steps li.lit { background: var(--grid-pale); border-color: var(--grid); color: var(--ink); }
-.anim .race .steps li.done { opacity: 0; transform: scale(.6); transition: opacity .3s, transform .4s cubic-bezier(.3,1.6,.5,1); }
-.anim .race .steps li.done.lit { opacity: 1; transform: none; }
-
 /* phone toast */
 .phone { position: relative; }
 .toast { position: absolute; left: 8px; right: 8px; top: 8px; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 9px 11px; background: rgba(255,255,255,.97); border-radius: 14px; box-shadow: 0 8px 20px rgba(0,0,0,.18); font-size: 12.5px; line-height: 1.3; transform: translateY(-130%); opacity: 0; }
@@ -207,16 +186,6 @@ figure { margin: 0; }
 .typer .tu { color: #9b9b9b; } .typer .tr { color: #f3f3f3; }
 .typer .caret::after { content: ""; display: inline-block; width: 3px; height: 1em; margin-left: 3px; vertical-align: -0.12em; background: #3fd2a0; animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
-
-/* states */
-.states { position: relative; }
-.states i { position: absolute; top: 0; bottom: 0; width: 25%; background: rgba(251, 252, 250, 0.62); transition: background .5s; }
-.states i:nth-of-type(1) { left: 0; } .states i:nth-of-type(2) { left: 25%; } .states i:nth-of-type(3) { left: 50%; } .states i:nth-of-type(4) { left: 75%; }
-.states i.cur { background: rgba(251, 252, 250, 0); }
-.state-names { display: grid; grid-template-columns: repeat(4, 1fr); margin: 14px 0 0; text-align: center; font-size: 15px; color: #9aa39e; }
-.state-names span { transition: color .4s; }
-.state-names span.cur { color: var(--green-deep); font-weight: 700; }
-.no-anim .states i { display: none; }
 
 /* chat */
 .chat { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; font: 19px/1.45 "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
@@ -250,7 +219,7 @@ figure { margin: 0; }
 .tile:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(16, 36, 26, 0.10); }
 .anim .tile.on:hover { transform: translateY(-4px); }
 
-@media (max-width: 640px) { .typer p { font-size: 22px; } .typer { padding: 18px 20px; min-height: 108px; } .chat { font-size: 17px; } .state-names { font-size: 13px; } }
+@media (max-width: 640px) { .typer p { font-size: 22px; } .typer { padding: 18px 20px; min-height: 108px; } .chat { font-size: 17px; } }
 @media (max-width: 380px) { .watch-row .hint { width: 70px; margin-left: 12px; font-size: 14px; } .hint svg { width: 38px; } .hint-how { font-size: 12.5px; } }
 @media (prefers-reduced-motion: reduce) { .watch { animation: none; } }
 
@@ -266,10 +235,8 @@ figure { margin: 0; }
 @media (max-width: 640px) {
   body { font-size: 18px; }
   .hero .sub { font-size: 19px; }
-  .big, .feature, .pair, .specs { padding-block: 64px; }
-  .big p, .feature p { font-size: 18px; }
-  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-  .steps li { margin-left: 0; min-height: 84px; }
+  .feature, .pair, .specs, .ease { padding-block: 64px; }
+  .feature p { font-size: 18px; }
   .tile { padding: 32px 24px; }
   .tile h3 { font-size: 27px; }
   .specs dl { grid-template-columns: minmax(0, 1fr); }
@@ -283,13 +250,365 @@ figure { margin: 0; }
   .hint { margin-top: 94px; margin-left: 16px; width: 96px; font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .notify.show { animation: none; } }
+
+/* ---------- for her: nothing to learn ---------- */
+.ease { padding-block: 104px 88px; }
+.ease-head { text-align: center; max-width: 780px; margin: 0 auto 46px; }
+.ease-head h2, .section-h { margin: 0; font: 700 clamp(34px, 5vw, 56px)/1.06 var(--body); letter-spacing: -0.02em; text-wrap: balance; }
+.ease-head > p:not(.kicker) { margin: 16px auto 0; font-size: 21px; color: #2c3740; }
+.ease-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+.btnviz { margin-top: 26px; display: flex; align-items: center; gap: 22px; }
+.bv-watch { position: relative; flex: none; width: 112px; height: 132px; border-radius: 34px; background: var(--case); box-shadow: inset 0 0 0 2px #3d4245, 0 12px 24px rgba(16, 36, 26, 0.18); }
+.bv-watch::before { content: ""; position: absolute; inset: 8px; border-radius: 27px; background: radial-gradient(circle at 50% 46%, #f2b84b 0 5%, rgba(242, 184, 75, .5) 9%, rgba(242, 184, 75, 0) 42%), #000; }
+.bv-btn { position: absolute; right: -6px; width: 7px; border-radius: 0 4px 4px 0; background: #444b50; }
+.bv-btn.top { top: 30px; height: 26px; background: #6d7a80; }
+.bv-btn.top::after { content: ""; position: absolute; left: -7px; top: 50%; width: 22px; height: 22px; margin-top: -11px; border-radius: 50%; border: 2px solid var(--green); opacity: 0; }
+.anim .tile.on .bv-btn.top::after { animation: bvpulse 2.2s ease-out infinite; }
+@keyframes bvpulse { 0% { transform: scale(.6); opacity: .9; } 70%, 100% { transform: scale(1.8); opacity: 0; } }
+.bv-btn.bot { top: 70px; height: 24px; }
+.bv-labels { display: grid; gap: 30px; font-size: 16px; line-height: 1.35; }
+.bv-labels div { position: relative; padding-left: 14px; border-left: 2.5px solid var(--green); }
+.bv-labels div.off { border-left-color: #b8c0bb; color: var(--muted); }
+.bv-labels b { display: block; }
+.bv-labels .hand { font-size: 18px; color: var(--pen); }
+
+/* ---------- for you: the family page ---------- */
+.feature .kicker { margin-bottom: 12px; }
+.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 13px; }
+.ticks li { position: relative; padding-left: 36px; font-size: 18.5px; line-height: 1.45; color: #2c3740; }
+.ticks li::before { content: "✓"; position: absolute; left: 0; top: 2px; width: 24px; height: 24px; border-radius: 50%; background: var(--green); color: #fff; font-size: 13px; font-weight: 700; display: grid; place-items: center; }
+.ticks b { color: var(--ink); }
+
+/* ---------- closing ---------- */
+.end { padding-block: 96px 104px; }
+.end h2 { font-size: clamp(34px, 5vw, 56px); }
+.end p { font-size: 21px; }
+.end-cta { display: flex; gap: 14px 26px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 30px !important; }
+.end .end-cta a { margin-top: 0; }
+.btn-g { display: inline-block; background: var(--green); color: #fff !important; padding: 14px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.btn-g:hover { background: var(--green-deep); }
+@media (max-width: 900px) { .ease-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .ease { padding-block: 72px 56px; }
+  .ease-head > p:not(.kicker), .end p { font-size: 18px; }
+  .ticks li { font-size: 17px; }
+  .btnviz { gap: 16px; }
+  .bv-watch { width: 96px; height: 114px; border-radius: 30px; }
+  .bv-labels { gap: 22px; font-size: 15px; }
+}
+
+/* ---------- scroll story: a phone's six steps, then one press ---------- */
+:root { --cjk: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+.scrolly { position: relative; background: linear-gradient(180deg, var(--paper) 0%, #f2f6f3 50%, var(--paper) 100%); }
+.sc-track { position: relative; height: 940vh; }
+.sc-stage { position: sticky; top: 56px; height: calc(100vh - 56px); height: calc(100svh - 56px); overflow: hidden; display: flex; align-items: center; }
+.sc-grid { width: 100%; height: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; }
+.sc-copy { min-width: 0; }
+.sc-kicker { margin: 0 0 10px; font-size: 17px; font-weight: 700; color: var(--green-deep); }
+.sc-title { margin: 0; font: 700 clamp(30px, 3.9vw, 46px)/1.08 var(--body); letter-spacing: -0.02em; text-wrap: balance; }
+.sc-steps { list-style: none; counter-reset: s; margin: 24px 0 0; padding: 0; display: grid; gap: 2px; }
+.sc-steps li { counter-increment: s; position: relative; padding: 8px 12px 8px 48px; border-radius: 14px; color: #a1aaa5; transition: background-color .3s, color .3s; }
+.sc-steps li::before { content: counter(s); position: absolute; left: 12px; top: 9px; width: 25px; height: 25px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font-size: 13px; font-weight: 700; line-height: 1; }
+.sc-steps li > b { display: block; font-size: 18px; line-height: 1.4; }
+.sc-steps li > span { display: block; max-height: 0; overflow: hidden; opacity: 0; font-size: 15.5px; line-height: 1.4; color: var(--muted); transition: max-height .35s, opacity .35s; }
+.sc-steps li.on { background: #fff4e3; color: var(--ink); }
+.sc-steps li.on > span { max-height: 3em; opacity: 1; }
+.sc-steps li.done { color: #5f6a64; }
+.sc-steps li.done::before { content: "✓"; border-color: transparent; background: #e9ede9; }
+.sc-watch-steps li.on { background: var(--grid-pale); }
+.sc-watch-steps li.ok.on::before, .sc-watch-steps li.ok.done::before { content: "✓"; background: var(--green); border-color: var(--green); color: #fff; }
+.sc-meter { margin: 18px 0 0 12px; display: flex; gap: 12px; font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sc-meter span + span::before { content: "·"; margin-right: 12px; }
+.sc-meter b { color: var(--pen); }
+.sc-sum { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.sc-sum > div { border-radius: 18px; padding: 20px 20px 18px; background: #fff; box-shadow: inset 0 0 0 1.5px #e9c48a; }
+.sc-sum > div.me { background: var(--grid-pale); box-shadow: inset 0 0 0 1.5px var(--grid); }
+.sc-sum b { display: block; font: 700 clamp(34px, 4vw, 46px)/1 var(--body); letter-spacing: -0.02em; }
+.sc-sum .me b { color: var(--green-deep); }
+.sc-sum span { display: block; margin-top: 8px; font-size: 16px; color: var(--muted); line-height: 1.35; }
+.sc-sum em { font-style: normal; }
+
+.sc-device { position: relative; height: 100%; min-height: 0; display: grid; place-items: center; }
+.sc-sub { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; text-align: center; font-size: 16px; line-height: 1.4; color: var(--muted); font-style: italic; min-height: 1.4em; transition: opacity .3s; }
+
+/* the phone: everything inside is sized in em, so one font-size scales it */
+.ph { --pw: min(290px, calc((100vh - 150px) / 2.1)); --pw: min(290px, calc((100svh - 150px) / 2.1)); position: absolute; width: var(--pw); font-size: calc(var(--pw) / 29.8); padding: .9em; border-radius: 4.9em; background: #15191b; box-shadow: inset 0 0 0 .2em #30373b, 0 2.4em 5em rgba(16, 36, 26, 0.26); will-change: transform, opacity; }
+.ph-screen { position: relative; width: 28em; height: 60.6em; border-radius: 4.1em; overflow: hidden; background: #0e1a24; font-family: var(--cjk); color: #fff; line-height: 1.3; }
+.ph-bar { position: absolute; z-index: 6; left: 0; right: 0; top: 0; height: 4.6em; display: flex; align-items: center; justify-content: space-between; padding: .5em 2.6em 0 3.6em; }
+.ph-bar > span { font: 600 1.35em/1 -apple-system, "Segoe UI", sans-serif; letter-spacing: .02em; }
+.ph-bar svg { height: 1.25em; width: auto; margin-left: .45em; }
+.ph-bar > div { display: flex; align-items: center; }
+.ph-bar.dark { color: #111; }
+.ph-island { position: absolute; z-index: 7; top: 1.1em; left: 50%; width: 8.6em; height: 2.5em; margin-left: -4.3em; border-radius: 2em; background: #000; }
+.scr { position: absolute; inset: 0; visibility: hidden; opacity: 0; }
+.wall { background: radial-gradient(120% 70% at 80% 10%, #5c8fb0 0%, rgba(92, 143, 176, 0) 60%), linear-gradient(165deg, #2e5f80 0%, #1d3d57 52%, #0d1b28 100%); }
+
+.lk-date { position: absolute; top: 8.6em; width: 100%; text-align: center; opacity: .9; }
+.lk-date span { font-size: 1.45em; font-weight: 500; }
+.lk-time { position: absolute; top: 11.2em; width: 100%; text-align: center; line-height: 1; }
+.lk-time span { font: 300 7.2em/1 -apple-system, "Segoe UI", sans-serif; letter-spacing: -.02em; }
+.lk-notes { position: absolute; left: 1.4em; right: 1.4em; top: 25em; display: grid; gap: .8em; }
+.lk-n { padding: 1em 1.2em; border-radius: 1.6em; background: rgba(255, 255, 255, .17); font-size: 1.15em; line-height: 1.35; }
+.lk-n b { display: block; font-size: .85em; opacity: .75; font-weight: 600; }
+.lk-swipe { position: absolute; bottom: 3.4em; width: 100%; text-align: center; opacity: .75; }
+.lk-swipe span { font-size: 1.15em; }
+.lk-bar { position: absolute; bottom: 1.1em; left: 50%; width: 10em; height: .45em; margin-left: -5em; border-radius: 1em; background: #fff; }
+
+.pin { background: rgba(8, 16, 24, .55); }
+.pin-t { position: absolute; top: 11.6em; width: 100%; text-align: center; }
+.pin-t span { font-size: 1.6em; }
+.pin-d { position: absolute; top: 15.6em; left: 50%; display: flex; gap: 1.5em; transform: translateX(-50%); }
+.pin-d i { width: 1.15em; height: 1.15em; border-radius: 50%; border: .13em solid #fff; }
+.pin-d i.f { background: #fff; }
+.pin-e { position: absolute; top: 19.4em; width: 100%; text-align: center; color: #ffd2c8; opacity: 0; }
+.pin-e span { font-size: 1.2em; }
+.k { position: absolute; width: 6em; height: 6em; margin: -3em 0 0 -3em; border-radius: 50%; background: rgba(255, 255, 255, .17); display: grid; place-content: center; text-align: center; transition: background-color .12s; }
+.k b { font: 400 2.7em/1 -apple-system, "Segoe UI", sans-serif; }
+.k small { display: block; margin-top: .15em; font-size: .78em; letter-spacing: .18em; opacity: .85; }
+.k.hit { background: rgba(255, 255, 255, .6); }
+
+.app { position: absolute; width: 5.4em; margin-left: -2.7em; text-align: center; }
+.app i { display: grid; place-items: center; width: 5.4em; height: 5.4em; margin-top: -2.7em; border-radius: 1.25em; box-shadow: 0 .2em .6em rgba(0, 0, 0, .2); }
+.app i svg { width: 2.6em; height: 2.6em; }
+.app span { display: block; margin-top: .45em; font-size: .98em; white-space: nowrap; text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
+.app.hit i { filter: brightness(.7); }
+.dock { position: absolute; left: 1.2em; right: 1.2em; bottom: 1.3em; height: 8.6em; border-radius: 3em; background: rgba(255, 255, 255, .2); }
+
+.wl { background: #ededed; color: #111; }
+.wl-top { position: absolute; top: 5em; width: 100%; text-align: center; }
+.wl-top span { font-size: 1.5em; font-weight: 600; }
+.wl-search { position: absolute; top: 8.2em; left: 1.2em; right: 1.2em; height: 2.9em; border-radius: .7em; background: #fff; color: #aaa; display: grid; place-items: center; font-size: 1em; }
+.wl-view { position: absolute; top: 11.8em; left: 0; right: 0; bottom: 5.8em; overflow: hidden; background: #fff; }
+.wl-rows { will-change: transform; }
+.row { position: relative; height: 6.4em; display: flex; align-items: center; gap: 1.1em; padding: 0 1.3em; }
+.row + .row::before { content: ""; position: absolute; left: 6.9em; right: 0; top: 0; height: 1px; background: #ececec; }
+.row i { flex: none; width: 2.95em; height: 2.95em; border-radius: .45em; display: grid; place-items: center; color: #fff; font-size: 1.5em; font-style: normal; font-weight: 600; }
+.row div { flex: 1; min-width: 0; }
+.row b { display: block; font-size: 1.3em; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row small { display: block; font-size: .98em; color: #999; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: .2em; }
+.row em { position: absolute; right: 1.5em; top: 1.5em; font-size: .85em; color: #b2b2b2; font-style: normal; }
+.row u { position: absolute; left: 5.6em; top: .6em; min-width: 1.9em; height: 1.9em; padding: 0 .45em; border-radius: 1em; background: #f04b3c; color: #fff; font-size: .82em; text-decoration: none; display: grid; place-items: center; }
+.row.hit { background: #e6e6e6; }
+.wl-tabs { position: absolute; left: 0; right: 0; bottom: 0; height: 5.8em; background: #f7f7f7; display: grid; grid-template-columns: repeat(4, 1fr); align-content: start; padding-top: 1em; text-align: center; color: #777; }
+.wl-tabs span { font-size: .95em; }
+.wl-tabs span:first-child { color: #1aad5a; font-weight: 600; }
+
+.ch { background: #ededed; color: #111; }
+.ch-top { position: absolute; top: 4.8em; left: 0; right: 0; height: 4.4em; display: flex; align-items: center; justify-content: space-between; padding: 0 1.4em; border-bottom: 1px solid #dcdcdc; }
+.ch-top span { font-size: 1.4em; font-weight: 600; }
+.ch-top span:first-child, .ch-top span:last-child { width: 1.6em; font-weight: 400; }
+.ch-top span:first-child { font-size: 2.2em; line-height: 1; }
+.ch-top span:last-child { text-align: right; font-weight: 700; }
+.ch-body { position: absolute; top: 10.4em; left: 0; right: 0; bottom: 7em; padding: 1em 1.3em; display: flex; flex-direction: column; gap: 1.1em; justify-content: flex-end; overflow: hidden; }
+.msg { display: flex; gap: .8em; align-items: flex-start; }
+.msg i { flex: none; width: 3.1em; height: 3.1em; border-radius: .5em; display: grid; place-items: center; color: #fff; font-style: normal; font-size: 1.15em; font-weight: 600; }
+.msg p { margin: 0; max-width: 17em; padding: .7em 1em; border-radius: .6em; background: #fff; font-size: 1.15em; line-height: 1.4; }
+.msg.me { flex-direction: row-reverse; }
+.msg.me p { background: #b7e59c; }
+.msg .nm { display: block; font-size: .78em; color: #999; margin-bottom: .2em; }
+.ch-v { transform-origin: right center; }
+.ch-v p { display: flex; align-items: center; gap: .6em; min-width: 7em; justify-content: flex-end; }
+.ch-v svg { width: 1.2em; height: 1.2em; }
+.ch-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 7em; background: #f7f7f7; border-top: 1px solid #e2e2e2; display: flex; align-items: flex-start; gap: .8em; padding: 1.1em 1em 0; }
+.ch-ic { flex: none; width: 2.9em; height: 2.9em; border-radius: 50%; border: .13em solid #222; display: grid; place-items: center; background: #f7f7f7; }
+.ch-ic svg { width: 1.6em; height: 1.6em; }
+.ch-in, .ch-hold { flex: 1; height: 3.1em; border-radius: .6em; background: #fff; }
+.ch-hold { display: none; place-items: center; font-size: 1.2em; font-weight: 600; color: #333; height: 2.6em; }
+.ch.voice .ch-in { display: none; } .ch.voice .ch-hold { display: grid; }
+.ch-hold.hit { background: #d8d8d8; }
+.ring { position: absolute; width: 5.4em; height: 5.4em; margin: -2.7em 0 0 -2.7em; border-radius: 50%; border: .3em solid #f59e42; opacity: 0; }
+.ch-rec { position: absolute; inset: 0; background: rgba(0, 0, 0, .42); visibility: hidden; opacity: 0; }
+.rec-box { position: absolute; left: 50%; top: 23em; width: 15em; height: 9em; margin-left: -7.5em; border-radius: 1.4em; background: #a5e38a; display: grid; place-items: center; }
+.rec-waves { display: flex; align-items: center; gap: .35em; height: 4em; }
+.rec-waves b { width: .32em; border-radius: .2em; background: #1d3a12; height: 1em; }
+.rec-t { position: absolute; bottom: .8em; font-size: 1em; color: #1d3a12; font-variant-numeric: tabular-nums; }
+.rec-foot { position: absolute; left: -2em; right: -2em; bottom: -4em; height: 12em; border-radius: 50% 50% 0 0; background: rgba(255, 255, 255, .88); color: #333; text-align: center; padding-top: 2.6em; }
+.rec-foot span { font-size: 1.15em; }
+.rec-hint { position: absolute; bottom: 13em; width: 100%; text-align: center; color: #fff; font-size: 1em; opacity: .85; }
+
+.touch { position: absolute; z-index: 9; left: 0; top: 0; width: 4.4em; height: 4.4em; margin: -2.2em 0 0 -2.2em; border-radius: 50%; background: rgba(255, 255, 255, .55); box-shadow: 0 0 0 .22em rgba(20, 30, 40, .28), 0 .4em 1em rgba(0, 0, 0, .25); opacity: 0; pointer-events: none; transition: transform .1s; }
+.touch.down { transform: scale(.78); background: rgba(255, 255, 255, .85); }
+
+/* the watch in the scroll story */
+.sw { --ww: min(250px, calc((100vh - 220px) * 0.53)); --ww: min(250px, calc((100svh - 220px) * 0.53)); position: absolute; width: var(--ww); font-size: calc(var(--ww) / 25); opacity: 0; visibility: hidden; will-change: transform, opacity; }
+.sw-strap { width: 15em; height: 6em; margin: 0 auto; background: var(--strap); position: relative; }
+.sw-strap.top { border-radius: 1.8em 1.8em .5em .5em; margin-bottom: -1.4em; }
+.sw-strap.bottom { border-radius: .5em .5em 1.8em 1.8em; margin-top: -1.4em; }
+.sw-strap::after { content: ""; position: absolute; left: 1.8em; right: 1.8em; top: 1em; bottom: 1em; border-left: 1.5px dashed rgba(255, 255, 255, .13); border-right: 1.5px dashed rgba(255, 255, 255, .13); }
+.sw-case { position: relative; z-index: 1; background: var(--case); border-radius: 6em; padding: 1.1em; box-shadow: inset 0 0 0 .2em #3d4245, 0 1.8em 3.6em rgba(16, 36, 26, 0.24); }
+.sw-case canvas { display: block; width: 100%; height: auto; aspect-ratio: 410 / 502; border-radius: 4.9em; background: #000; }
+.sw-btn { position: absolute; right: -.75em; width: .8em; border-radius: 0 .5em .5em 0; background: #444b50; }
+.sw-btn.top { top: 7.2em; height: 4.6em; transition: right .1s, background-color .2s; }
+.sw-btn.top.down { right: -.5em; background: #6d7a80; }
+.sw-btn.bottom { top: 13.6em; height: 4.2em; }
+.sw .touch { left: auto; right: -2.6em; top: 9.5em; font-size: 1.1em; background: rgba(255, 255, 255, .7); }
+.sw-sent { position: absolute; left: 50%; bottom: -1.2em; transform: translate(-50%, 50%) scale(.6); padding: .5em 1.2em; border-radius: 2em; background: var(--green); color: #fff; font: 700 1.3em/1 var(--body); opacity: 0; transition: opacity .3s, transform .4s cubic-bezier(.3, 1.6, .5, 1); white-space: nowrap; }
+.sw-sent.on { opacity: 1; transform: translate(-50%, 50%) scale(1); }
+
+/* without motion: a plain list and the finished watch */
+.no-anim .sc-track { height: auto; }
+.no-anim .sc-stage { position: static; height: auto; padding-block: 72px; }
+.no-anim .sc-steps li { color: var(--ink); }
+.no-anim .sc-steps li > span { max-height: none; opacity: 1; }
+.no-anim .sc-watch-steps, .no-anim .sc-sum { display: grid !important; }
+.no-anim .sc-device { height: auto; padding: 20px 0; }
+.no-anim .sc-device .ph { display: none; }
+.no-anim .sc-device .sw { position: relative; opacity: 1; visibility: visible; }
+.no-anim .sc-meter, .no-anim .sc-sub { display: none; }
+
+@media (max-width: 900px) {
+  .sc-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 6px; align-items: stretch; padding-top: 14px; padding-bottom: 8px; }
+  .sc-kicker { font-size: 14px; margin-bottom: 4px; }
+  .sc-title { font-size: clamp(22px, 6vw, 30px); }
+  .sc-steps { margin-top: 8px; }
+  .sc-steps li { display: none; padding: 6px 10px 6px 42px; }
+  .sc-steps li::before { left: 10px; top: 7px; width: 23px; height: 23px; }
+  .sc-steps li.on { display: block; }
+  .sc-steps li > b { font-size: 16.5px; }
+  .sc-steps li > span { font-size: 14.5px; }
+  .sc-meter { margin: 6px 0 0 10px; font-size: 13.5px; }
+  .sc-sum { margin-top: 12px; gap: 10px; }
+  .sc-sum > div { padding: 14px; }
+  .sc-sum span { font-size: 14px; }
+  .ph { --pw: min(260px, calc((100vh - 330px) / 2.08)); --pw: min(260px, calc((100svh - 330px) / 2.08)); }
+  .sw { --ww: min(210px, calc((100vh - 360px) * 0.53)); --ww: min(210px, calc((100svh - 360px) * 0.53)); }
+  .sc-sub { font-size: 14px; bottom: 2px; }
+  .no-anim .sc-steps li { display: block; }
+}
+
+/* ---------- the conversation, as a short animated film ---------- */
+.story { padding-block: 104px 96px; background: #f2f6f3; }
+.st-head { text-align: center; }
+.story h2 { margin: 0 auto; max-width: 15em; font: 700 clamp(32px, 4.6vw, 54px)/1.06 var(--body); letter-spacing: -0.02em; text-wrap: balance; }
+.story .kicker { margin: 0 0 12px; }
+.story .lead { margin: 18px auto 0; max-width: 34em; font-size: 20px; color: #2c3740; }
+.st-frame { margin-top: 44px; border-radius: 28px; overflow: hidden; background: #fff; box-shadow: 0 30px 70px rgba(16, 36, 26, 0.14); }
+.st-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; font-size: 10px;
+  background: radial-gradient(60% 80% at 22% 60%, #fbf3e4 0%, rgba(251, 243, 228, 0) 70%), radial-gradient(60% 80% at 78% 55%, #e7f2ec 0%, rgba(231, 242, 236, 0) 70%), #f7f8f5; }
+.st-label { position: absolute; top: 2.6em; color: #7b8781; letter-spacing: .02em; }
+.st-label span { font: 700 1.55em/1 var(--body); }
+.st-label.mom { left: 5em; } .st-label.you { right: 5em; }
+.st-path { position: absolute; inset: 0; width: 100%; height: 100%; }
+.st-dot { position: absolute; left: 0; top: 0; width: 2.4em; height: 2.4em; margin: -1.2em 0 0 -1.2em; border-radius: 50%; background: radial-gradient(circle, #fff 0 22%, #f2b84b 30%, rgba(242, 184, 75, 0) 70%); opacity: 0; }
+.st-dot.you { background: radial-gradient(circle, #fff 0 22%, #2f8a5b 30%, rgba(47, 138, 91, 0) 70%); }
+
+.st-wpos, .st-ppos { position: absolute; transform: translate(-50%, -50%); }
+.st-wpos { left: 24em; top: 29.5em; }
+.st-ppos { left: 76em; top: 30.6em; }
+.st-stage .sw { position: relative; width: 25em; font-size: .8em; opacity: 1; visibility: visible; }
+.st-stage .sw .touch { font-size: 1em; }
+.st-ripple { position: absolute; inset: -1em; pointer-events: none; }
+.st-ripple i { position: absolute; inset: 0; border-radius: 6.5em; border: .25em solid #f2b84b; opacity: 0; }
+.st-stage .ph { position: relative; width: auto; font-size: .76em; }
+
+.st-cap { position: absolute; left: 28%; right: 38%; bottom: 2.2em; margin: 0; text-align: center; color: #3c4a44; }
+.st-cap span { font: italic 1.7em/1.35 var(--body); }
+.st-end { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(247, 248, 245, .97); opacity: 0; visibility: hidden; transition: opacity .6s, visibility 0s .6s; }
+.st-end.on { opacity: 1; visibility: visible; transition: opacity .6s; }
+.st-end p { margin: 0; text-align: center; font: 700 4.6em/1.12 var(--body); letter-spacing: -0.02em; color: var(--ink); }
+
+.st-bar { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.st-play { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 0; background: var(--ink); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.st-play svg { width: 18px; height: 18px; }
+.st-chapters { display: flex; gap: 6px; flex-wrap: wrap; flex: 1; min-width: 0; }
+.st-chapters button { border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 12px; font-size: 14.5px; cursor: pointer; color: var(--muted); }
+.st-chapters button b { color: inherit; margin-right: 4px; }
+.st-chapters button.on { border-color: var(--green); background: var(--grid-pale); color: var(--green-deep); font-weight: 700; }
+.st-progress { flex-basis: 100%; height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.st-progress b { display: block; height: 100%; width: 0; background: var(--green); }
+
+/* the family page inside the story's phone (sized in em like the phone) */
+.fp { background: #faf7f2; color: #1f1b16; }
+.fp-top { position: absolute; top: 5.2em; left: 1.6em; right: 1.6em; display: flex; align-items: center; justify-content: space-between; }
+.fp-brand { display: flex; align-items: center; gap: .5em; }
+.fp-brand span { font-size: 1.35em; font-weight: 700; letter-spacing: .04em; }
+.fp-brand i { width: .8em; height: .8em; border-radius: 50%; background: #d99a2b; box-shadow: 0 0 0 .3em #fff3da; }
+.fp-pills { display: flex; gap: .5em; }
+.fp-pills b { width: 2.8em; height: 2.8em; border-radius: 1.5em; border: 1px solid #ede6dc; background: #fff; display: grid; place-items: center; }
+.fp-pills b span { font-size: .85em; font-weight: 500; }
+.fp-hero { position: absolute; top: 9.4em; left: 1.6em; right: 1.6em; display: flex; gap: 1.2em; align-items: center; }
+.fp-sphere { flex: none; width: 6.4em; height: 6.4em; border-radius: 1.8em; background: radial-gradient(circle at 50% 50%, #f2b84b 0 6%, rgba(242, 184, 75, .55) 9%, rgba(242, 184, 75, 0) 45%), #17130e; }
+.fp-sphere.glow { box-shadow: 0 0 0 .3em rgba(242, 184, 75, .35); }
+.fp-h1 span { display: block; font-size: 1.75em; font-weight: 700; line-height: 1.2; }
+.fp-h1 small { display: block; margin-top: .3em; font-size: .9em; color: #756b60; }
+.fp-h1 small i { display: inline-block; width: .6em; height: .6em; border-radius: 50%; background: #2f8a5b; margin-right: .35em; }
+.fp-list { position: absolute; top: 18em; left: 1.4em; right: 1.4em; bottom: 9.6em; overflow: hidden; display: flex; flex-direction: column; gap: .9em; }
+.fp-day { font-size: .95em; font-weight: 600; color: #756b60; margin: .2em .3em 0; }
+.fp-card { position: relative; flex: none; display: grid; grid-template-columns: 3.8em 1fr; gap: .2em 1em; padding: 1em 1.1em; border-radius: 1.5em; background: #fff; box-shadow: 0 .1em .3em rgba(60, 40, 10, .06), 0 .6em 1.6em rgba(60, 40, 10, .06); transform-origin: top center; }
+.fp-card.mine { background: #e6f3eb; box-shadow: none; }
+.fp-play { grid-row: span 2; width: 3.8em; height: 3.8em; border-radius: 50%; background: #d99a2b; display: grid; place-items: center; position: relative; }
+.fp-card.mine .fp-play { background: #2f8a5b; }
+.fp-play svg { width: 1.6em; height: 1.6em; }
+.fp-play.on::after { content: ""; position: absolute; inset: -.4em; border-radius: 50%; border: .15em solid #d99a2b; animation: fpring 1.4s ease-out infinite; }
+@keyframes fpring { 0% { transform: scale(.9); opacity: .9; } 100% { transform: scale(1.3); opacity: 0; } }
+.fp-title span { font-size: 1.15em; font-weight: 650; line-height: 1.3; }
+.fp-title small { display: block; font-size: .78em; font-weight: 600; color: #1e6b44; }
+.fp-meta { display: flex; align-items: center; gap: .7em; color: #756b60; }
+.fp-meta em { font-style: normal; font-size: .85em; }
+.fp-bar { flex: 1; height: .3em; border-radius: .3em; background: #ede6dc; overflow: hidden; }
+.fp-bar b { display: block; height: 100%; width: 0; background: #d99a2b; }
+.fp-card.mine .fp-bar b { background: #2f8a5b; }
+.fp-said { grid-column: 1 / -1; margin-top: .2em; }
+.fp-said span { font-size: 1.02em; line-height: 1.45; }
+.fp-state { grid-column: 1 / -1; justify-self: end; color: #756b60; }
+.fp-state span { font-size: .85em; }
+.fp-state.ok { color: #1e6b44; font-weight: 600; }
+.fp-new { grid-column: 1 / -1; justify-self: end; color: #e8873a; font-weight: 600; }
+.fp-new span { font-size: .85em; }
+.fp-new.heard { color: #756b60; font-weight: 400; }
+.fp-comp { position: absolute; left: 0; right: 0; bottom: 0; height: 9.6em; background: rgba(250, 247, 242, .96); border-top: 1px solid #ede6dc; padding: .9em 1.4em 0; }
+.fp-who { color: #756b60; margin-bottom: .6em; } .fp-who span { font-size: .9em; } .fp-who b { color: #1f1b16; }
+.fp-talk { height: 4.4em; border-radius: 1.2em; background: #2f8a5b; color: #fff; display: grid; place-items: center; transition: filter .1s; }
+.fp-talk span { font-size: 1.25em; font-weight: 650; }
+.fp-talk.down { filter: brightness(.88); }
+.fp-banner { position: absolute; z-index: 8; top: 1.2em; left: 1em; right: 1em; padding: 1.1em 1.2em; border-radius: 1.8em; background: rgba(255, 255, 255, .97); box-shadow: 0 .8em 2.4em rgba(0, 0, 0, .18); display: grid; grid-template-columns: 3em 1fr; gap: .1em .9em; transform: translateY(-140%); }
+.fp-banner i { grid-row: span 2; width: 3em; height: 3em; border-radius: .8em; background: #17130e; display: grid; place-items: center; }
+.fp-banner i::after { content: ""; width: .9em; height: .9em; border-radius: 50%; background: #f2b84b; box-shadow: 0 0 .6em #f2b84b; }
+.fp-banner b span { font-size: .95em; }
+.fp-banner small { color: #555; } .fp-banner small span { font-size: .95em; }
+.fp-rec { position: absolute; inset: 0; z-index: 7; background: rgba(10, 8, 6, .5); display: grid; place-items: center; }
+.fp-rec > div { width: 18em; padding: 2.2em 1.6em 1.8em; border-radius: 2.2em; background: #fff; text-align: center; }
+.fp-ring { width: 8em; height: 8em; margin: 0 auto 1.2em; border-radius: 50%; background: #2f8a5b; position: relative; display: grid; place-items: center; }
+.fp-ring::before { content: ""; position: absolute; inset: -.8em; border-radius: 50%; background: #2f8a5b; opacity: .22; transform: scale(var(--lvl, 1)); }
+.fp-ring svg { width: 3em; height: 3em; position: relative; }
+.fp-rect span { font-size: 2.1em; font-weight: 700; font-variant-numeric: tabular-nums; }
+.fp-rech { color: #756b60; margin-top: .4em; } .fp-rech span { font-size: 1em; }
+.fp-toast { position: absolute; z-index: 9; left: 50%; top: 5em; transform: translate(-50%, -2em); padding: .8em 1.3em; border-radius: 2em; background: #1f1b16; color: #faf7f2; white-space: nowrap; opacity: 0; }
+.fp-toast span { font-size: .95em; }
+.st-stage .touch { z-index: 10; }
+
+/* tall layout for phones */
+.st-stage.tall { aspect-ratio: 2 / 3; }
+.st-stage.tall .st-wpos { left: 50em; top: 32.5em; }
+.st-stage.tall .st-ppos { left: 50em; top: 111em; }
+.st-stage.tall .sw { font-size: 1.36em; }
+.st-stage.tall .ph { font-size: 1.2em; }
+.st-stage.tall .st-label { top: 3.2em; }
+.st-stage.tall .st-label span { font-size: 3.2em; }
+.st-stage.tall .st-label.mom { left: 5em; } .st-stage.tall .st-label.you { display: none; }
+.st-stage.tall .st-cap { left: 5%; right: 5%; bottom: auto; top: 60.2em; }
+.st-stage.tall .st-cap span { font-size: 3.2em; }
+.st-stage.tall .st-end p { font-size: 7.4em; }
+
+/* without motion: the last frame, still */
+.no-anim .st-play, .no-anim .st-progress { display: none; }
+
+@media (max-width: 640px) {
+  .story { padding-block: 72px 64px; }
+  .story .lead { font-size: 18px; }
+  .st-frame { margin-top: 30px; border-radius: 22px; }
+  .st-bar { padding: 12px; gap: 10px; }
+  .st-chapters button { font-size: 13px; padding: 5px 10px; }
+}
+
 </style>
 
 <header class="nav">
   <div class="in">
-    <a class="logo" href="#top" aria-label="捎话 Shāohuà, home"><span aria-hidden="true" style="display:flex"><i lang="zh-CN">捎</i><i lang="zh-CN">话</i></span>Shāohuà</a>
+    <a class="logo" href="#top" aria-label="说话 Shuōhuà, home"><span aria-hidden="true" style="display:flex"><i lang="zh-CN">说</i><i lang="zh-CN">话</i></span>Shuōhuà</a>
     <ul>
-      <li class="opt"><a href="#features">Features</a></li>
+      <li class="opt"><a href="#features">How it works</a></li>
+      <li class="opt"><a href="#family">For family</a></li>
       <li><a href="#specs">Specs</a></li>
       <li><a href="about.html">About</a></li>
     </ul>
@@ -300,10 +619,10 @@ figure { margin: 0; }
 <section class="hero">
   <div class="in">
     <div>
-      <p class="kicker" data-rise="0"><span lang="zh-CN">捎话</span> means “pass a message along.”</p>
+      <p class="kicker" data-rise="0"><span lang="zh-CN">说话</span> means “talk.”</p>
       <h1 data-rise="1">Made to be easy.</h1>
-      <p class="sub" data-rise="2">Press one button and talk. Your family hears your voice, and the watch tells you when it’s sent.</p>
-      <p class="cta" data-rise="3"><a href="#features">See what it does</a><a href="about.html">Why I made it</a></p>
+      <p class="sub" data-rise="2">A watch your parents can use from the first day. They press one button and talk. You hear their voice on your phone, and you can answer back.</p>
+      <p class="cta" data-rise="3"><a href="#features">See how it works</a><a href="#story">Watch a conversation</a></p>
     </div>
     <div class="demo-wrap" data-rise="2"><figure class="demo" aria-label="Try the watch">
     <div class="watch-row">
@@ -343,69 +662,141 @@ figure { margin: 0; }
   </div>
 </section>
 
-<section class="big" id="features">
-  <div class="in">
-    <h2 data-reveal>One button. No menus. No typing.</h2>
-    <p data-reveal>Sending a voice message on a phone takes six steps. On <span lang="zh-CN">捎话</span>, it takes two.</p>
-    <div class="race" id="race" data-reveal>
-      <div class="lane">
-        <p class="lane-name">WeChat on a smartphone <small class="tally" id="tally-w"></small></p>
-        <ol class="steps">
-          <li>Unlock the phone</li><li>Open WeChat</li><li>Find the family chat</li><li>Switch to voice</li><li>Hold <span lang="zh-CN">按住 说话</span> while talking</li><li>Let go to send</li>
-        </ol>
+<section class="scrolly" id="features" aria-label="Sending one voice message: phone versus 说话">
+  <div class="sc-track" id="sc-track">
+    <div class="sc-stage">
+      <div class="in sc-grid">
+        <div class="sc-copy">
+          <p class="sc-kicker" id="sc-kicker">What it takes Mom to send you one voice message</p>
+          <h2 class="sc-title" id="sc-title">On a phone: six steps. Every time.</h2>
+          <ol class="sc-steps" id="sc-steps">
+            <li><b>Unlock the phone.</b><span>Six digits. Get one wrong and start again.</span></li>
+            <li><b>Open WeChat.</b><span>One small icon among two dozen.</span></li>
+            <li><b>Find the family chat.</b><span>Past the work groups, the parcels, the ads.</span></li>
+            <li><b>Switch to voice.</b><span>A tiny button in the corner.</span></li>
+            <li><b>Hold <span lang="zh-CN">按住 说话</span> while talking.</b><span>Let go too early and it cuts off.</span></li>
+            <li><b>Let go to send.</b><span>Slide your thumb by accident and it’s gone.</span></li>
+          </ol>
+          <ol class="sc-steps sc-watch-steps" id="sc-wsteps" hidden>
+            <li><b>Press the top button.</b><span>No unlocking, no apps, no menus.</span></li>
+            <li><b>Talk.</b><span>Her words show up in big type as she speaks.</span></li>
+            <li class="ok"><b>Sent.</b><span>The watch says so out loud.</span></li>
+          </ol>
+          <div class="sc-sum" id="sc-sum" hidden>
+            <div><b id="sum-phone">6 steps</b><span>on a phone, <em id="sum-touch">18 touches</em></span></div>
+            <div class="me"><b>1 press</b><span>on <span lang="zh-CN">说话</span></span></div>
+          </div>
+          <p class="sc-meter" id="sc-meter" aria-hidden="true"><span id="sc-count">Step 1 of 6</span><span id="sc-touches">0 touches</span></p>
+        </div>
+        <div class="sc-device" aria-hidden="true">
+          <div class="ph" id="sc-phone">
+            <div class="ph-screen" id="ph-screen"></div>
+          </div>
+          <div class="sw" id="sc-watch">
+            <div class="sw-strap top"></div>
+            <div class="sw-case"><canvas id="sc-face" width="410" height="502"></canvas><span class="sw-btn top" id="sc-wbtn"></span><span class="sw-btn bottom"></span><span class="touch" id="sc-wtouch"></span></div>
+            <div class="sw-strap bottom"></div>
+            <div class="sw-sent" id="sc-sent">✓ Sent</div>
+          </div>
+          <p class="sc-sub" id="sc-sub"></p>
+        </div>
       </div>
-      <div class="lane mine">
-        <p class="lane-name"><span lang="zh-CN">捎话</span> <small class="tally" id="tally-t"></small></p>
-        <ol class="steps">
-          <li>Press the button</li><li>Talk</li><li class="done">Sent ✓</li>
-        </ol>
+    </div>
+  </div>
+</section>
+
+
+<section class="story" id="story">
+  <div class="in st-head">
+    <p class="kicker" data-reveal>Watch one conversation</p>
+    <h2 data-reveal>She talks. You answer. She hears you.</h2>
+    <p class="lead" data-reveal>Mom presses one button and asks you a question. You hear her voice on your phone and answer by holding one button. Her watch plays your voice out loud.</p>
+  </div>
+  <div class="in">
+    <div class="st-frame" data-reveal>
+      <div class="st-stage" id="st-stage" role="img" aria-label="Animation: Mom asks on her watch if you are coming home for dinner. The message arrives on your phone, you record a reply, and her watch plays it.">
+        <div class="st-label mom"><span>Mom, at home</span></div>
+        <div class="st-label you"><span>You, at work</span></div>
+        <svg class="st-path" id="st-path" viewBox="0 0 100 56.25" preserveAspectRatio="none" aria-hidden="true">
+          <path id="st-arc" d="M 37 15 C 45 2, 55 2, 62 12" fill="none" stroke="#9fc8b2" stroke-width=".35" stroke-dasharray="1 1.2" stroke-linecap="round"/>
+        </svg>
+        <div class="st-dot" id="st-dot" aria-hidden="true"></div>
+        <div class="st-wpos" aria-hidden="true"><div class="sw" id="st-watch">
+          <div class="sw-strap top"></div>
+          <div class="sw-case"><canvas id="st-face" width="410" height="502"></canvas><span class="sw-btn top" id="st-wbtn"></span><span class="sw-btn bottom"></span><span class="touch" id="st-wtouch"></span><span class="st-ripple" id="st-ripple"><i></i><i></i><i></i></span></div>
+          <div class="sw-strap bottom"></div>
+        </div></div>
+        <div class="st-ppos" aria-hidden="true"><div class="ph" id="st-phone"><div class="ph-screen fp" id="st-screen"></div></div></div>
+        <p class="st-cap" aria-live="off"><span id="st-cap"></span></p>
+        <div class="st-end" id="st-end"><p>No apps for her.<br>No missed calls for you.</p></div>
+      </div>
+      <div class="st-bar">
+        <button class="st-play" id="st-play" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg></button>
+        <div class="st-chapters" id="st-chapters">
+          <button type="button" data-at="0"><b>1</b> Mom asks</button>
+          <button type="button" data-at="6.8"><b>2</b> You hear her</button>
+          <button type="button" data-at="12.8"><b>3</b> You answer</button>
+          <button type="button" data-at="18"><b>4</b> She hears you</button>
+        </div>
+        <div class="st-progress"><b id="st-progress"></b></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="feature tint">
+
+<section class="ease" id="ease">
   <div class="in">
-    <div class="text" data-reveal>
-      <h2>Your family hears your voice, not just your words.</h2>
-      <p>Every message arrives with the original recording, a written transcript, a short title, and an English translation. Family members open it from a private link in any phone browser, with nothing to install.</p>
+    <div class="ease-head">
+      <p class="kicker" data-reveal>For her</p>
+      <h2 data-reveal>Nothing to learn.</h2>
+      <p data-reveal>If she can press a doorbell, she can use <span lang="zh-CN">说话</span>. No passwords, no apps, no tiny icons.</p>
     </div>
-    <div class="pic" data-reveal><div class="phone"><div class="toast" aria-hidden="true"><span class="tdot"></span><span class="tmsg"><b lang="zh-CN">周末带青菜和鸡蛋</b><small lang="zh-CN">妈妈 · 刚刚</small></span><span class="tplay">▶ 0:03</span></div><img src="images/family-page.png" width="352" height="759" alt="The family page on a phone, listing voice messages with play buttons and transcripts."></div></div>
+    <div class="ease-grid">
+      <div class="tile" data-reveal>
+        <h3>One button. That’s the manual.</h3>
+        <p>Tap the top button and talk. Tap it twice and ask a question instead. The bottom button turns the watch on and off.</p>
+        <div class="btnviz" aria-hidden="true">
+          <div class="bv-watch"><span class="bv-btn top"></span><span class="bv-btn bot"></span></div>
+          <div class="bv-labels">
+            <div><b>Top button</b><span class="hand">按一下 说话</span> · tap once to talk</div>
+            <div class="off"><b>Bottom button</b>Power</div>
+          </div>
+        </div>
+      </div>
+      <div class="tile" data-reveal>
+        <h3>Words big enough to read.</h3>
+        <p>What she says appears in large type as she speaks, so she knows she was heard right. Then the watch tells her, out loud, that it’s sent.</p>
+        <div class="typer" id="typer" aria-hidden="true"><p class="tu" lang="zh-CN"></p><p class="tr" lang="zh-CN"></p></div>
+      </div>
+      <div class="tile" data-reveal>
+        <h3>Ask it anything.</h3>
+        <p>Double-tap the button and <span lang="zh-CN">说话</span> answers out loud instead: the weather, a recipe, how to say a word.</p>
+        <div class="chat" id="chat" lang="zh-CN"><p class="q">明天要不要带伞？</p><p class="dots" aria-hidden="true"><i></i><i></i><i></i></p><p class="a">明天下午可能会下雨，出门记得带伞。</p></div>
+      </div>
+      <div class="tile" data-reveal>
+        <h3>Nothing watching her.</h3>
+        <p>No tracking and no health monitoring. Her recordings stay on your family’s own computer, not a company’s server.</p>
+        <ul class="struck" id="struck" aria-label="Left out on purpose"><li>Apps</li><li>Location tracking</li><li>Ads</li><li>Passwords</li><li>Step counts</li></ul>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="feature flip">
+<section class="feature tint" id="family">
   <div class="in">
     <div class="text" data-reveal>
-      <h2>Big words, as you say them.</h2>
-      <p>What you say appears in large text while you’re still talking, so you know you were heard right. Replies type out in step with the voice reading them. Pick the layout that’s easiest to read.</p>
+      <p class="kicker">For you</p>
+      <h2>For you, it’s just a link.</h2>
+      <p>No app to install and no account to make. Open the private link on any phone, and her messages are waiting.</p>
+      <ul class="ticks">
+        <li><b>Her real voice,</b> with the words written out and a short title, so you can see what it’s about at a glance.</li>
+        <li><b>Answer in seconds,</b> by voice or by typing. Her watch reads typed answers out loud.</li>
+        <li><b>Know she heard you.</b> Each answer shows when it played on her watch.</li>
+        <li><b>English translations</b> for family who don’t read Chinese.</li>
+      </ul>
     </div>
-    <div class="pic" data-reveal><div class="typer" id="typer" aria-hidden="true"><p class="tu" lang="zh-CN"></p><p class="tr" lang="zh-CN"></p></div><img class="shadowed" src="images/watch-layouts.png" width="1228" height="426" alt="Three text layouts on the watch: Classic, Conversation, and Minimal."></div>
-  </div>
-</section>
-
-<section class="feature tint">
-  <div class="in">
-    <div class="text" data-reveal>
-      <h2>You can always tell what it’s doing.</h2>
-      <p>A soft light on the screen moves with your voice while it listens, circles while it thinks, and swells when it speaks. No icons to decode.</p>
-    </div>
-    <div class="pic" data-reveal><div class="states" id="states"><img class="shadowed" src="images/neural-states.png" width="1812" height="580" alt="The watch face in four states: waiting, listening, thinking, and speaking."><i></i><i></i><i></i><i></i></div><p class="state-names" id="state-names"><span>Waiting</span><span>Listening</span><span>Thinking</span><span>Speaking</span></p></div>
-  </div>
-</section>
-
-<section class="pair">
-  <div class="in">
-    <div class="tile" data-reveal>
-      <h3>Ask it anything.</h3>
-      <p>Double-press the button and <span lang="zh-CN">捎话</span> answers questions out loud instead: the weather, a recipe, how to say a word.</p>
-      <div class="chat" id="chat" lang="zh-CN"><p class="q">明天要不要带伞？</p><p class="dots" aria-hidden="true"><i></i><i></i><i></i></p><p class="a">明天下午可能会下雨，出门记得带伞。</p></div>
-    </div>
-    <div class="tile" data-reveal>
-      <h3>Nothing watching you.</h3>
-      <p>No tracking and no health monitoring. Recordings stay on your family’s own computer, not a company server.</p>
-      <ul class="struck" id="struck" aria-label="Left out on purpose"><li>Apps</li><li>Location tracking</li><li>Notifications</li><li>Passwords</li><li>Step counts</li></ul>
-    </div>
+    <div class="pic" data-reveal><div class="phone"><div class="toast" aria-hidden="true"><span class="tdot"></span><span class="tmsg"><b lang="zh-CN">周末回来吃饭吗？我包饺子。</b><small lang="zh-CN">妈妈 · 刚刚</small></span><span class="tplay">▶ 0:04</span></div><img src="images/family-page.png" width="520" height="1125" alt="The family page on a phone: Mom’s voice messages with play buttons and transcripts, a reply marked as played on her watch, and a button to hold and answer."></div></div>
   </div>
 </section>
 
@@ -414,53 +805,47 @@ figure { margin: 0; }
     <h2 data-reveal>Specs</h2>
     <dl id="specs-list">
       <dt>Display</dt><dd>2.06-inch AMOLED touchscreen, 410 × 502</dd>
-      <dt>Controls</dt><dd>One side button: press to talk, double-press to switch modes</dd>
+      <dt>Buttons</dt><dd>Top: tap to talk, double-tap to switch modes. Bottom: power.</dd>
       <dt>Modes</dt><dd>Relay to family (default) · AI answers</dd>
+      <dt>Family replies</dt><dd>Played out loud on the watch with the words on screen; the watch chimes and wakes when one arrives</dd>
       <dt>Audio</dt><dd>Microphone and speaker</dd>
       <dt>Language</dt><dd>Mandarin Chinese</dd>
       <dt>Connection</dt><dd>Wi-Fi</dd>
-      <dt>For family</dt><dd>Private web page with voice, transcript, title, and English translation</dd>
+      <dt>For family</dt><dd>Private web page: listen, read the transcript and an English translation, reply by voice or text</dd>
       <dt>Settings</dt><dd>Volume, brightness, text layout, face color (gold, jade, blue)</dd>
-      <dt>Strap</dt><dd>Standard quick-release; works with easy-on velcro bands</dd>
+      <dt>Strap</dt><dd>Standard quick-release; works with easy-on hook-and-loop bands</dd>
+      <dt>Inside</dt><dd>ESP32-S3, running the open-source xiaozhi voice software</dd>
     </dl>
-    <p class="note"><span lang="zh-CN">捎话</span> is a working concept, built on an ESP32-S3 watch and the open-source xiaozhi voice software. It is not for sale.</p>
+    <p class="note"><span lang="zh-CN">说话</span> is a working concept built on an off-the-shelf ESP32-S3 watch. It is not for sale.</p>
   </div>
 </section>
 
 <section class="end">
   <div class="in">
-    <h2 data-reveal>Why a watch?</h2>
-    <p>Because it’s already on your wrist when you want to say something.</p>
-    <a href="about.html">Read the story behind it ›</a>
+    <h2 data-reveal>Hear from them more often.</h2>
+    <p>Give your parents a way to reach you that takes one press, and a way to hear you answer.</p>
+    <p class="end-cta"><a class="btn-g" href="#top">Try the watch</a><a href="about.html">Read the story behind it ›</a></p>
   </div>
 </section>
 </main>
 
-<footer class="foot"><div class="in"><span>© 2026 Matthew Tso</span><span><a href="about.html">About</a> · Screens shown are rendered from the watch’s own display code; family messages are samples.</span></div></footer>
+<footer class="foot"><div class="in"><span>© 2026 Matthew Tso</span><span><a href="about.html">About</a> · Watch screens are rendered from the watch’s own display code, and the family page from the real page; messages are samples.</span></div></footer>
 
 <script>
+/* The watch face, drawn the same way the watch firmware draws it: 64 points on a sphere,
+   each joined to its 3 nearest neighbours, a status line on top and big text at the bottom.
+   TJFace(canvas) -> { draw(state), pal(name) }. Used by the hero demo, the scroll story
+   and the conversation story. */
 (function () {
   "use strict";
-  var cv = document.getElementById("face");
-  var ctx = cv && cv.getContext ? cv.getContext("2d") : null;
-  if (!ctx) return;
-  var W = 410, H = 502;
-  var dpr = Math.min(2, window.devicePixelRatio || 1);
-  cv.width = Math.round(W * dpr);
-  cv.height = Math.round(H * dpr);
-  var reduce = false;
-  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
-
+  var W = 410, H = 502, N = 64;
+  var FONT = "'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC',sans-serif";
   var PAL = {
     gold: { core: [255, 243, 210], main: [242, 184, 75], accent: [255, 138, 76], soft: [255, 248, 234] },
     jade: { core: [226, 255, 243], main: [63, 210, 160], accent: [43, 166, 201], soft: [237, 255, 247] },
     blue: { core: [228, 239, 255], main: [90, 162, 255], accent: [155, 123, 255], soft: [242, 246, 255] }
   };
-  var pal = PAL.jade;
-  var FONT = "'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC',sans-serif";
-
-  // The same network as the watch: 64 points on a sphere, each joined to its 3 nearest neighbours.
-  var N = 64, nodes = [], edges = [], adj = [], seen = {}, i, j, k;
+  var nodes = [], edges = [], adj = [], seen = {}, i, j, k;
   for (i = 0; i < N; i++) {
     var y0 = 1 - (i + 0.5) / N * 2, r0 = Math.sqrt(Math.max(0, 1 - y0 * y0)), a0 = i * 2.399963;
     nodes.push([Math.cos(a0) * r0, y0, Math.sin(a0) * r0]);
@@ -480,130 +865,171 @@ figure { margin: 0; }
       if (!seen[key]) { seen[key] = 1; edges.push([i, j]); adj[i].push(j); adj[j].push(i); }
     }
   }
-  var seed = 0x2545f491;
-  function rnd() { seed ^= seed << 13; seed >>>= 0; seed ^= seed >>> 17; seed ^= seed << 5; seed >>>= 0; return seed; }
-  var pulses = [];
-  for (k = 0; k < 8; k++) { var e0 = edges[rnd() % edges.length]; pulses.push({ from: e0[0], to: e0[1], pos: (rnd() % 1000) / 1000 }); }
 
-  function col(c, a) { a = a < 0 ? 0 : (a > 1 ? 1 : a); return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a.toFixed(3) + ")"; }
-  function disc(x, y, r, c, a) { if (a <= 0.004) return; ctx.fillStyle = col(c, a); ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); }
-  function glow(x, y, r, c, a) {
-    if (a <= 0.004) return;
-    var g = ctx.createRadialGradient(x, y, 0, x, y, r);
-    g.addColorStop(0, col(c, a)); g.addColorStop(1, col(c, 0));
-    ctx.fillStyle = g; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
-  }
-  function cometPoint(a, cx, cy, R) {
-    var ring = R * 1.32, ex = Math.cos(a) * ring, ey = Math.sin(a) * ring * 0.34;
-    return { x: cx + ex * 0.92866 + ey * 0.37092, y: cy - ex * 0.37092 + ey * 0.92866, f: 0.5 + 0.5 * Math.sin(a) };
-  }
+  window.TJFace = function (cv, palName) {
+    var ctx = cv && cv.getContext ? cv.getContext("2d") : null;
+    if (!ctx) return null;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = Math.round(W * dpr);
+    cv.height = Math.round(H * dpr);
+    var pal = PAL[palName] || PAL.gold;
+    var seed = 0x2545f491;
+    function rnd() { seed ^= seed << 13; seed >>>= 0; seed ^= seed >>> 17; seed ^= seed << 5; seed >>>= 0; return seed; }
+    var pulses = [];
+    for (var p0 = 0; p0 < 8; p0++) { var e0 = edges[rnd() % edges.length]; pulses.push({ from: e0[0], to: e0[1], pos: (rnd() % 1000) / 1000 }); }
 
-  function avatar(t, dt, cx, cy, R, lvl, lis, think) {
-    ctx.globalCompositeOperation = "lighter";
-    glow(cx, cy, R * 1.45, pal.main, 0.17);
-    var sz = Math.max(0.6, Math.min(1.2, R / 84));
-    var ay = t * 0.35, ax = 0.35 * Math.sin(t * 0.2);
-    var cay = Math.cos(ay), say = Math.sin(ay), cax = Math.cos(ax), sax = Math.sin(ax);
-    var breathe = 1 - 0.035 * think * (0.5 + 0.5 * Math.sin(t * 5));
-    var hp = cometPoint(t * 4.2, cx, cy, R), wa = Math.atan2(hp.y - cy, hp.x - cx);
-    var P = [], n, a, b, q;
-    for (var i = 0; i < N; i++) {
-      var v = nodes[i];
-      var x = v[0] * cay + v[2] * say, z = -v[0] * say + v[2] * cay, y = v[1];
-      var y2 = y * cax - z * sax, z2 = y * sax + z * cax;
-      y = y2; z = z2;
-      var side = Math.pow(Math.abs(x) / Math.sqrt(x * x + y * y + 1e-6), 1.4);
-      var d = 1 + 0.025 * Math.sin(t * 1.2 + i) + lvl * 0.72 * (0.3 + 0.7 * side) * (0.55 + 0.45 * Math.sin(t * 6 + i * 1.7)) + lis * 0.06 * Math.sin(t * 7 + i);
-      d *= breathe;
-      var sc = 300 / (300 - z * R * d), w = 0;
-      if (think > 0.01) { var da = Math.atan2(y, x) - wa; da -= Math.PI * Math.round(da / Math.PI); w = think * Math.exp(-da * da * 2.5); }
-      P.push({ x: cx + x * R * d * sc, y: cy + y * R * d * sc, z: (z + 1) * 0.5, w: w });
+    function col(c, a) { a = a < 0 ? 0 : (a > 1 ? 1 : a); return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a.toFixed(3) + ")"; }
+    function disc(x, y, r, c, a) { if (a <= 0.004) return; ctx.fillStyle = col(c, a); ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); }
+    function glow(x, y, r, c, a) {
+      if (a <= 0.004) return;
+      var g = ctx.createRadialGradient(x, y, 0, x, y, r);
+      g.addColorStop(0, col(c, a)); g.addColorStop(1, col(c, 0));
+      ctx.fillStyle = g; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
     }
-    if (lvl > 0.02) glow(cx, cy, R * 0.95, pal.accent, lvl * 0.32);
-    ctx.lineWidth = Math.max(1.1, 1.5 * sz);
-    ctx.lineCap = "round";
-    for (var e = 0; e < edges.length; e++) {
-      a = P[edges[e][0]]; b = P[edges[e][1]];
-      var mz = (a.z + b.z) * 0.5;
-      ctx.strokeStyle = col(pal.main, 0.07 + 0.45 * mz * mz + 0.3 * lvl * mz + 0.35 * (a.w + b.w));
-      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    function cometPoint(a, cx, cy, R) {
+      var ring = R * 1.32, ex = Math.cos(a) * ring, ey = Math.sin(a) * ring * 0.34;
+      return { x: cx + ex * 0.92866 + ey * 0.37092, y: cy - ex * 0.37092 + ey * 0.92866, f: 0.5 + 0.5 * Math.sin(a) };
     }
-    for (i = 0; i < N; i++) {
-      n = P[i];
-      disc(n.x, n.y, (1.4 + 2.6 * n.z + 1.6 * n.w) * sz, (n.z > 0.6 || n.w > 0.4) ? pal.soft : pal.main, Math.min(1, 0.3 + 0.7 * n.z + 0.6 * n.w));
-    }
-    var pa = Math.min(1, think + 0.4 * lvl + 0.12), speed = 1.1 + 2.4 * think;
-    for (var p = 0; p < pulses.length; p++) {
-      var pu = pulses[p];
-      pu.pos += dt * speed;
-      if (pu.pos >= 1) { pu.pos = 0; pu.from = pu.to; var nb = adj[pu.to]; pu.to = nb[rnd() % nb.length]; }
-      a = P[pu.from]; b = P[pu.to];
-      var px = a.x + (b.x - a.x) * pu.pos, py = a.y + (b.y - a.y) * pu.pos;
-      glow(px, py, 10 * sz, pal.accent, 0.55 * pa);
-      disc(px, py, 2.6 * sz, pal.core, pa);
-    }
-    if (think > 0.01) {
-      ctx.lineWidth = 1.2;
-      var q0 = cometPoint(0, cx, cy, R);
-      for (var s = 1; s <= 56; s++) {
-        q = cometPoint(s * 6.2832 / 56, cx, cy, R);
-        ctx.strokeStyle = col(pal.main, 0.10 * think * (0.4 + 0.6 * q.f));
-        ctx.beginPath(); ctx.moveTo(q0.x, q0.y); ctx.lineTo(q.x, q.y); ctx.stroke();
-        q0 = q;
+    function avatar(t, dt, cx, cy, R, lvl, lis, think, dim) {
+      ctx.globalCompositeOperation = "lighter";
+      glow(cx, cy, R * 1.45, pal.main, 0.17 * dim);
+      var sz = Math.max(0.6, Math.min(1.2, R / 84));
+      var ay = t * 0.35, ax = 0.35 * Math.sin(t * 0.2);
+      var cay = Math.cos(ay), say = Math.sin(ay), cax = Math.cos(ax), sax = Math.sin(ax);
+      var breathe = 1 - 0.035 * think * (0.5 + 0.5 * Math.sin(t * 5));
+      var hp = cometPoint(t * 4.2, cx, cy, R), wa = Math.atan2(hp.y - cy, hp.x - cx);
+      var P = [], n, a, b, q;
+      for (var i = 0; i < N; i++) {
+        var v = nodes[i];
+        var x = v[0] * cay + v[2] * say, z = -v[0] * say + v[2] * cay, y = v[1];
+        var y2 = y * cax - z * sax, z2 = y * sax + z * cax;
+        y = y2; z = z2;
+        var side = Math.pow(Math.abs(x) / Math.sqrt(x * x + y * y + 1e-6), 1.4);
+        var d = 1 + 0.025 * Math.sin(t * 1.2 + i) + lvl * 0.72 * (0.3 + 0.7 * side) * (0.55 + 0.45 * Math.sin(t * 6 + i * 1.7)) + lis * 0.06 * Math.sin(t * 7 + i);
+        d *= breathe;
+        var sc = 300 / (300 - z * R * d), w = 0;
+        if (think > 0.01) { var da = Math.atan2(y, x) - wa; da -= Math.PI * Math.round(da / Math.PI); w = think * Math.exp(-da * da * 2.5); }
+        P.push({ x: cx + x * R * d * sc, y: cy + y * R * d * sc, z: (z + 1) * 0.5, w: w });
       }
-      for (var c = 0; c < 2; c++) {
-        var head = t * 4.2 + c * Math.PI;
-        for (var s2 = 13; s2 >= 0; s2--) {
-          q = cometPoint(head - s2 * 0.075, cx, cy, R);
-          var fade = 1 - s2 / 14, depth = 0.45 + 0.55 * q.f;
-          if (s2 === 0) glow(q.x, q.y, 13 * sz, pal.accent, 0.7 * think * depth);
-          disc(q.x, q.y, (0.8 + 2.6 * fade) * sz, s2 === 0 ? pal.core : pal.main, think * depth * fade);
+      if (lvl > 0.02) glow(cx, cy, R * 0.95, pal.accent, lvl * 0.32 * dim);
+      ctx.lineWidth = Math.max(1.1, 1.5 * sz);
+      ctx.lineCap = "round";
+      for (var e = 0; e < edges.length; e++) {
+        a = P[edges[e][0]]; b = P[edges[e][1]];
+        var mz = (a.z + b.z) * 0.5;
+        ctx.strokeStyle = col(pal.main, (0.07 + 0.45 * mz * mz + 0.3 * lvl * mz + 0.35 * (a.w + b.w)) * dim);
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+      for (i = 0; i < N; i++) {
+        n = P[i];
+        disc(n.x, n.y, (1.4 + 2.6 * n.z + 1.6 * n.w) * sz, (n.z > 0.6 || n.w > 0.4) ? pal.soft : pal.main, Math.min(1, 0.3 + 0.7 * n.z + 0.6 * n.w) * dim);
+      }
+      var pa = Math.min(1, think + 0.4 * lvl + 0.12) * dim, speed = 1.1 + 2.4 * think;
+      for (var p = 0; p < pulses.length; p++) {
+        var pu = pulses[p];
+        pu.pos += dt * speed;
+        if (pu.pos >= 1) { pu.pos = 0; pu.from = pu.to; var nb = adj[pu.to]; pu.to = nb[rnd() % nb.length]; }
+        a = P[pu.from]; b = P[pu.to];
+        var px = a.x + (b.x - a.x) * pu.pos, py = a.y + (b.y - a.y) * pu.pos;
+        glow(px, py, 10 * sz, pal.accent, 0.55 * pa);
+        disc(px, py, 2.6 * sz, pal.core, pa);
+      }
+      if (think > 0.01) {
+        ctx.lineWidth = 1.2;
+        var q0 = cometPoint(0, cx, cy, R);
+        for (var s = 1; s <= 56; s++) {
+          q = cometPoint(s * 6.2832 / 56, cx, cy, R);
+          ctx.strokeStyle = col(pal.main, 0.10 * think * (0.4 + 0.6 * q.f));
+          ctx.beginPath(); ctx.moveTo(q0.x, q0.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          q0 = q;
+        }
+        for (var c = 0; c < 2; c++) {
+          var head = t * 4.2 + c * Math.PI;
+          for (var s2 = 13; s2 >= 0; s2--) {
+            q = cometPoint(head - s2 * 0.075, cx, cy, R);
+            var fade = 1 - s2 / 14, depth = 0.45 + 0.55 * q.f;
+            if (s2 === 0) glow(q.x, q.y, 13 * sz, pal.accent, 0.7 * think * depth);
+            disc(q.x, q.y, (0.8 + 2.6 * fade) * sz, s2 === 0 ? pal.core : pal.main, think * depth * fade);
+          }
         }
       }
+      ctx.globalCompositeOperation = "source-over";
     }
-    ctx.globalCompositeOperation = "source-over";
-  }
+    function rrect(x, y, w, h, r) {
+      ctx.beginPath(); ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+    }
+    function topbar(status, accent) {
+      ctx.save(); ctx.translate(74, 32); ctx.fillStyle = "#dadada";
+      for (var g = 0; g < 8; g++) { ctx.rotate(Math.PI / 4); ctx.fillRect(-2.6, -12.5, 5.2, 6); }
+      ctx.beginPath(); ctx.arc(0, 0, 8.5, 0, 6.2832); ctx.fill();
+      ctx.fillStyle = "#000"; ctx.beginPath(); ctx.arc(0, 0, 3.6, 0, 6.2832); ctx.fill();
+      ctx.restore();
+      ctx.font = "30px " + FONT; ctx.textBaseline = "middle";
+      ctx.textAlign = "right"; ctx.fillStyle = "#dadada"; ctx.fillText("76%", 364, 33);
+      ctx.strokeStyle = "#dadada"; ctx.lineWidth = 2; rrect(248, 22, 40, 20, 5); ctx.stroke();
+      ctx.fillStyle = "#f0f0f0"; rrect(253, 27, 21, 10, 2); ctx.fill();
+      ctx.fillStyle = "#dadada"; ctx.fillRect(289, 28, 3, 8);
+      var hs = [7, 12, 17, 22];
+      for (var b = 0; b < 4; b++) { ctx.fillStyle = b < 3 ? "#f0f0f0" : "#4a4a4d"; rrect(205 + b * 8, 43 - hs[b], 5, hs[b], 2); ctx.fill(); }
+      ctx.textAlign = "center"; ctx.fillStyle = accent ? col(pal.main, 1) : "#a8a8a8"; ctx.fillText(status, 205, 75);
+    }
+    function wrapText(text, width) {
+      var lines = [], cur = "";
+      for (var i = 0; i < text.length; i++) {
+        var next = cur + text.charAt(i);
+        if (cur && ctx.measureText(next).width > width) { lines.push(cur); cur = text.charAt(i); } else { cur = next; }
+      }
+      if (cur) lines.push(cur);
+      return lines;
+    }
+    function textBlock(user, reply) {
+      ctx.font = "30px " + FONT; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+      var ul = user ? wrapText(user, 342).slice(-1) : [];
+      var rl = reply ? wrapText(reply, 342).slice(-3) : [];
+      var y = 474 - 43 * (ul.length + rl.length) - (ul.length && rl.length ? 6 : 0);
+      ctx.fillStyle = "#9b9b9b";
+      for (var a = 0; a < ul.length; a++) { ctx.fillText(ul[a], 34, y + 33); y += 43; }
+      if (ul.length && rl.length) y += 6;
+      ctx.fillStyle = "#f3f3f3";
+      for (var b = 0; b < rl.length; b++) { ctx.fillText(rl[b], 34, y + 33); y += 43; }
+    }
+    return {
+      pal: function (name) { if (PAL[name]) pal = PAL[name]; },
+      // s: { t, dt, cy, R, lvl, lis, think, status, accent, user, reply, dim }
+      draw: function (s) {
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.globalCompositeOperation = "source-over";
+        ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
+        var dim = s.dim == null ? 1 : s.dim;
+        avatar(s.t || 0, s.dt || 0, 205, s.cy || 262, s.R || 86, s.lvl || 0, s.lis || 0, s.think || 0, dim);
+        topbar(s.status || "待命", !!s.accent);
+        textBlock(s.user || "", s.reply || "");
+        if (dim < 1) { ctx.fillStyle = "rgba(0,0,0," + (1 - dim).toFixed(3) + ")"; ctx.fillRect(0, 0, W, H); }
+      }
+    };
+  };
+  // the same syllable-like loudness the demos use for speech
+  window.TJFace.syll = function (time, rate, s0) {
+    function hash(n) { var x = Math.sin(n * 12.9898) * 43758.5453; return x - Math.floor(x); }
+    var s = time * rate, kk = Math.floor(s), f = s - kk;
+    return (0.5 + 0.5 * hash(kk + s0)) * Math.pow(Math.sin(Math.PI * f), 2);
+  };
+})();
+</script>
 
-  function rrect(x, y, w, h, r) {
-    ctx.beginPath(); ctx.moveTo(x + r, y);
-    ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
-    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
-  }
-  function topbar(status) {
-    ctx.save(); ctx.translate(74, 32); ctx.fillStyle = "#dadada";
-    for (var g = 0; g < 8; g++) { ctx.rotate(Math.PI / 4); ctx.fillRect(-2.6, -12.5, 5.2, 6); }
-    ctx.beginPath(); ctx.arc(0, 0, 8.5, 0, 6.2832); ctx.fill();
-    ctx.fillStyle = "#000"; ctx.beginPath(); ctx.arc(0, 0, 3.6, 0, 6.2832); ctx.fill();
-    ctx.restore();
-    ctx.font = "30px " + FONT; ctx.textBaseline = "middle";
-    ctx.textAlign = "right"; ctx.fillStyle = "#dadada"; ctx.fillText("76%", 364, 33);
-    ctx.strokeStyle = "#dadada"; ctx.lineWidth = 2; rrect(248, 22, 40, 20, 5); ctx.stroke();
-    ctx.fillStyle = "#f0f0f0"; rrect(253, 27, 21, 10, 2); ctx.fill();
-    ctx.fillStyle = "#dadada"; ctx.fillRect(289, 28, 3, 8);
-    var hs = [7, 12, 17, 22];
-    for (var b = 0; b < 4; b++) { ctx.fillStyle = b < 3 ? "#f0f0f0" : "#4a4a4d"; rrect(205 + b * 8, 43 - hs[b], 5, hs[b], 2); ctx.fill(); }
-    ctx.textAlign = "center"; ctx.fillStyle = "#a8a8a8"; ctx.fillText(status, 205, 75);
-  }
-  function wrapText(text, width) {
-    var lines = [], cur = "";
-    for (var i = 0; i < text.length; i++) {
-      var next = cur + text.charAt(i);
-      if (cur && ctx.measureText(next).width > width) { lines.push(cur); cur = text.charAt(i); } else { cur = next; }
-    }
-    if (cur) lines.push(cur);
-    return lines;
-  }
-  function textBlock(user, reply) {
-    ctx.font = "30px " + FONT; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
-    var ul = user ? wrapText(user, 342).slice(-1) : [];
-    var rl = reply ? wrapText(reply, 342).slice(-3) : [];
-    var y = 474 - 43 * (ul.length + rl.length) - (ul.length && rl.length ? 6 : 0);
-    ctx.fillStyle = "#9b9b9b";
-    for (var a = 0; a < ul.length; a++) { ctx.fillText(ul[a], 34, y + 33); y += 43; }
-    if (ul.length && rl.length) y += 6;
-    ctx.fillStyle = "#f3f3f3";
-    for (var b = 0; b < rl.length; b++) { ctx.fillText(rl[b], 34, y + 33); y += 43; }
-  }
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("face");
+  if (!cv || !window.TJFace) return;
+  var reduce = false;
+  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+
+  var face = window.TJFace(cv, "jade");
+  if (!face) return;
+  var syll = window.TJFace.syll;
 
   // What the demo says. Relay mode is exactly what the real watch does; the AI answer is a sample.
   var SCRIPTS = {
@@ -613,8 +1039,6 @@ figure { margin: 0; }
   var mode = "relay", phase = "idle", pt = 0, script = SCRIPTS.relay;
   var userText = "", replyText = "", status = "待命", toast = "", toastT = 0;
   var lvl = 0, lis = 0, thk = 0, cyNow = 262, rNow = 86, t = 0, raf = 0, last = 0, onScreen = true;
-  function hash(n) { var x = Math.sin(n * 12.9898) * 43758.5453; return x - Math.floor(x); }
-  function syll(time, rate, s0) { var s = time * rate, kk = Math.floor(s), f = s - kk; return (0.5 + 0.5 * hash(kk + s0)) * Math.pow(Math.sin(Math.PI * f), 2); }
   function follow(v, target, dt) { var r = target > v ? 0.45 : 0.16; return v + (target - v) * Math.min(1, r * dt * 60); }
 
   var note = document.getElementById("demo-note");
@@ -665,12 +1089,7 @@ figure { margin: 0; }
     rNow += ((hasText ? 72 : 86) - rNow) * Math.min(1, dt * 5);
   }
   function draw(dt) {
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.globalCompositeOperation = "source-over";
-    ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
-    avatar(t, reduce ? 0 : dt, 205, cyNow, rNow, lvl, lis, thk);
-    topbar(status);
-    textBlock(userText, replyText);
+    face.draw({ t: t, dt: reduce ? 0 : dt, cy: cyNow, R: rNow, lvl: lvl, lis: lis, think: thk, status: status, user: userText, reply: replyText });
   }
   function frame(ts) {
     raf = 0;
@@ -705,7 +1124,7 @@ figure { margin: 0; }
   modeBtns.forEach(function (b) { b.addEventListener("click", function () { setMode(b.getAttribute("data-mode")); }); });
   palBtns.forEach(function (b) {
     b.addEventListener("click", function () {
-      pal = PAL[b.getAttribute("data-pal")];
+      face.pal(b.getAttribute("data-pal"));
       palBtns.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
       start();
     });
@@ -767,28 +1186,7 @@ figure { margin: 0; }
     Array.prototype.forEach.call(el.children, function (c, i) { c.style.transitionDelay = (Math.floor(i / 2) * 0.07) + "s"; });
   }, true, 0.1);
 
-  var timers = [];
-  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
-
-  // the race: six steps against two
-  var race = document.getElementById("race");
-  whenSeen(race, function () {
-    var lanes = race.querySelectorAll(".steps");
-    var w = lanes[0].children, t = lanes[1].children;
-    var tw = document.getElementById("tally-w"), tt = document.getElementById("tally-t");
-    if (root.classList.contains("no-anim")) { tw.textContent = "6 steps"; tt.textContent = "2 steps"; return; }
-    function run() {
-      Array.prototype.forEach.call(w, function (li) { li.classList.remove("lit"); });
-      Array.prototype.forEach.call(t, function (li) { li.classList.remove("lit"); });
-      tw.textContent = ""; tt.textContent = "";
-      Array.prototype.forEach.call(w, function (li, i) { setTimeout(function () { li.classList.add("lit"); tw.textContent = (i + 1) + (i ? " steps" : " step"); }, 400 + i * 650); });
-      Array.prototype.forEach.call(t, function (li, i) { setTimeout(function () { li.classList.add("lit"); if (i < 2) tt.textContent = (i + 1) + (i ? " steps" : " step"); else tt.textContent = "2 steps, done"; }, 400 + i * 650); });
-      setTimeout(run, 400 + 6 * 650 + 3000);
-    }
-    run();
-  }, true, 0.4);
-
-  // watch text typing in step
+  // big words typed out on the watch
   var typer = document.getElementById("typer");
   if (typer) {
     var tu = typer.querySelector(".tu"), tr = typer.querySelector(".tr");
@@ -802,14 +1200,6 @@ figure { margin: 0; }
       function loop() { tu.textContent = ""; tr.textContent = ""; type(tu, U, 190, function () { type(tr, A, 150, function () { setTimeout(loop, 2600); }); }); }
       loop();
     }, true, 0.5);
-  }
-
-  // four states, one at a time
-  var states = document.getElementById("states");
-  if (states && !root.classList.contains("no-anim")) {
-    var masks = states.querySelectorAll("i"), names = document.getElementById("state-names").children, k = 0;
-    function show() { for (var j = 0; j < 4; j++) { masks[j].classList.toggle("cur", j === k); names[j].classList.toggle("cur", j === k); } k = (k + 1) % 4; }
-    show(); setInterval(show, 1700);
   }
 
   // question and answer
@@ -832,6 +1222,628 @@ figure { margin: 0; }
   var touched = false;
   ["talk", "boot", "face"].forEach(function (id) { var el = document.getElementById(id); if (el) el.addEventListener("pointerdown", function () { touched = true; }); });
   if (!reduce) setTimeout(function () { if (!touched && window.scrollY < 300) { var b = document.getElementById("talk"); if (b) b.click(); } }, 1800);
+})();
+</script>
+<script>
+/* Scroll story: sending one voice message on a phone (six steps), then on 说话 (one press).
+   Everything is driven by how far the page has scrolled through #sc-track. */
+(function () {
+  "use strict";
+  var track = document.getElementById("sc-track");
+  var screen = document.getElementById("ph-screen");
+  if (!track || !screen) return;
+  var reduce = false;
+  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+  var staticMode = reduce || !("IntersectionObserver" in window) || !window.requestAnimationFrame;
+
+  // ------------------------------------------------------------------ the phone, built once
+  var G = {
+    cam: '<rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.6"/><path d="M8.5 7l1.4-2.5h4.2L15.5 7"/>',
+    clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>',
+    pin: '<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+    lines: '<path d="M6 7h12M6 12h12M6 17h8"/>',
+    gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',
+    note: '<path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2.4"/><circle cx="17" cy="16" r="2.4"/>',
+    play: '<path d="M9 6.5v11l9-5.5z"/>',
+    folder: '<path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/>',
+    bag: '<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>',
+    card: '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/>',
+    dots: '<circle cx="7" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="17" cy="12" r="1.6"/>',
+    heart: '<path d="M12 19s-7-4.4-7-9.2A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 1.8C19 14.6 12 19 12 19z"/>',
+    bowl: '<path d="M4 11h16a8 8 0 0 1-16 0zM9 7.5c0-1 1-1 1-2M14 7.5c0-1 1-1 1-2"/>',
+    grid: '<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M8.5 8h7M8.5 12h1M12 12h1M15.5 12h0M8.5 16h1M12 16h1M15.5 16h0"/>',
+    mail: '<rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M4 7l8 6 8-6"/>',
+    book: '<path d="M4.5 5.5h6a2 2 0 0 1 1.5 1v12.5a2 2 0 0 0-1.5-1h-6zM19.5 5.5h-6a2 2 0 0 0-1.5 1v12.5a2 2 0 0 1 1.5-1h6z"/>',
+    phone: '<path d="M7 4h3l1.5 4-2 1.5a10 10 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15 15 0 0 1 5 6a2 2 0 0 1 2-2z"/>',
+    compass: '<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+    person: '<circle cx="12" cy="9" r="3.5"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/>',
+    flower: '<circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="7" r="2.6"/><circle cx="12" cy="17" r="2.6"/><circle cx="7" cy="12" r="2.6"/><circle cx="17" cy="12" r="2.6"/>',
+    cal: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 9.5h16M9 3.5v3M15 3.5v3"/>',
+    msg: '<rect x="4" y="5" width="16" height="11" rx="3"/><path d="M8 16v3l3.5-3"/>'
+  };
+  function svg(name, color) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="' + (color || "#fff") + '" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + G[name] + "</svg>";
+  }
+  var APPS = [
+    ["日历", "#ffffff", "cal", "#e5534b"], ["照片", "#f4b23f", "flower"], ["相机", "#4b4f55", "cam"], ["时钟", "#1c1c1e", "clock"],
+    ["天气", "#3d8be0", "sun"], ["地图", "#4fb36a", "pin"], ["备忘录", "#f2c14a", "lines"], ["设置", "#8e8e93", "gear"],
+    ["新闻", "#e5534b", "lines"], ["音乐", "#f2536b", "note"], ["视频", "#6c5ce7", "play"], ["文件", "#4aa3df", "folder"],
+    ["购物", "#ff7a45", "bag"], ["银行", "#b83a32", "card"], ["微信", "#2bb24c", "dots"], ["健康", "#ffffff", "heart", "#f2536b"],
+    ["外卖", "#f6b71a", "bowl"], ["计算器", "#3a3a3c", "grid"], ["邮件", "#3b82f6", "mail"], ["阅读", "#ff9f43", "book"]
+  ];
+  var DOCK = [["电话", "#34c759", "phone"], ["短信", "#34c759", "msg"], ["浏览器", "#2f80ed", "compass"], ["通讯录", "#9a9a9e", "person"]];
+  var COLX = [4.3, 10.77, 17.23, 23.7], ROWY = [11.4, 19.1, 26.8, 34.5, 42.2], DOCKY = 55.2;
+  var WECHAT = { x: COLX[2], y: ROWY[3] };
+  var KX = [7.4, 14, 20.6], KY = [27, 34, 41, 48];
+  var LETTERS = { 2: "ABC", 3: "DEF", 4: "GHI", 5: "JKL", 6: "MNO", 7: "PQRS", 8: "TUV", 9: "WXYZ" };
+  function keyPos(d) { d = +d; if (d === 0) return { x: KX[1], y: KY[3] }; return { x: KX[(d - 1) % 3], y: KY[Math.floor((d - 1) / 3)] }; }
+  var ROWS = [
+    ["工作群(42)", "张总：明早九点开会，大家准时", "18:40", "12", "#4a7bd0", "工"],
+    ["快递通知", "您的包裹已到小区驿站", "18:21", "1", "#ff9f1a", "快"],
+    ["小区业主群", "物业：明天上午停水两小时", "17:55", "35", "#2bb24c", "业"],
+    ["订阅号消息", "今日新闻早知道", "17:30", "8", "#3d8be0", "订"],
+    ["王阿姨", "广场舞改到七点半了", "16:48", "", "#d35d6e", "王"],
+    ["李医生", "复查时间定在下周三", "15:20", "", "#16a085", "李"],
+    ["超市优惠", "鸡蛋特价，限今天", "14:02", "3", "#e67e22", "超"],
+    ["老同学群", "[图片]", "12:15", "99+", "#8e44ad", "同"],
+    ["家人群(5)", "女儿：妈，周末想吃什么？", "昨天", "2", "#c86b4a", "家"],
+    ["银行通知", "您尾号 0372 的账户有一笔支出", "昨天", "", "#2c3e50", "银"],
+    ["文件传输助手", "", "周一", "", "#27ae60", "文"],
+    ["服务通知", "", "周一", "", "#7f8c8d", "服"]
+  ];
+  var FAMILY_ROW = 8, LIST_TOP = 11.8, ROW_H = 6.4, LIST_SCROLL = 30.2;
+  var VOICE_BTN = { x: 2.45, y: 56.15 }, HOLD = { x: 12.2, y: 56.2 };
+
+  var h = [];
+  h.push('<div class="ph-island"></div><div class="ph-bar" id="ph-bar"><span>18:42</span><div>' +
+    '<svg viewBox="0 0 20 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="5" y="5.5" width="3" height="6.5" rx=".8"/><rect x="10" y="3" width="3" height="9" rx=".8"/><rect x="15" y="0" width="3" height="12" rx=".8"/></svg>' +
+    '<svg viewBox="0 0 26 12"><rect x=".8" y=".8" width="21" height="10.4" rx="3" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".5"/><rect x="2.6" y="2.6" width="14" height="6.8" rx="1.6" fill="currentColor"/><rect x="23.3" y="4" width="1.8" height="4" rx=".8" fill="currentColor" opacity=".5"/></svg></div></div>');
+  h.push('<div class="scr wall" id="ph-lock"><div class="lk-date"><span>12月1日 星期二</span></div><div class="lk-time"><span>18:42</span></div>' +
+    '<div class="lk-notes"><div class="lk-n"><b>快递</b>您的包裹已到小区驿站</div><div class="lk-n"><b>天气</b>明天有雨，出门记得带伞</div></div>' +
+    '<div class="lk-swipe"><span>上滑解锁</span></div><div class="lk-bar"></div></div>');
+  var keys = "";
+  for (var d = 1; d <= 10; d++) {
+    var dd = d % 10, kp = keyPos(dd);
+    keys += '<span class="k" id="k' + dd + '" style="left:' + kp.x + "em;top:" + kp.y + 'em"><b>' + dd + "</b><small>" + (LETTERS[dd] || "&nbsp;") + "</small></span>";
+  }
+  h.push('<div class="scr wall" id="ph-pinwrap"><div class="scr pin" id="ph-pin" style="visibility:inherit;opacity:1"><div class="pin-t"><span>输入密码</span></div><div class="pin-d" id="pin-d"><i></i><i></i><i></i><i></i><i></i><i></i></div>' +
+    '<div class="pin-e" id="pin-e"><span>密码错误，请再试一次</span></div>' + keys + "</div></div>");
+  var apps = "";
+  APPS.forEach(function (a, i) {
+    var x = COLX[i % 4], y = ROWY[Math.floor(i / 4)];
+    apps += '<div class="app" id="app' + i + '" style="left:' + x + "em;top:" + y + 'em"><i style="background:' + a[1] + '">' + svg(a[2], a[3]) + "</i><span>" + a[0] + "</span></div>";
+  });
+  var dock = "";
+  DOCK.forEach(function (a, i) {
+    dock += '<div class="app" style="left:' + COLX[i] + "em;top:" + DOCKY + 'em"><i style="background:' + a[1] + '">' + svg(a[2]) + "</i></div>";
+  });
+  h.push('<div class="scr wall" id="ph-home"><div class="dock"></div>' + apps + dock + "</div>");
+  var rows = "";
+  ROWS.forEach(function (r, i) {
+    rows += '<div class="row" id="row' + i + '"><i style="background:' + r[4] + '">' + r[5] + "</i><div><b>" + r[0] + "</b><small>" + (r[1] || "&nbsp;") + "</small></div><em>" + r[2] + "</em>" + (r[3] ? "<u>" + r[3] + "</u>" : "") + "</div>";
+  });
+  h.push('<div class="scr wl" id="ph-list"><div class="wl-top"><span>微信(28)</span></div><div class="wl-search">搜索</div><div class="wl-view"><div class="wl-rows" id="wl-rows">' + rows + '</div></div>' +
+    '<div class="wl-tabs"><span>微信</span><span>通讯录</span><span>发现</span><span>我</span></div></div>');
+  var bars = "";
+  for (var b = 0; b < 14; b++) bars += "<b></b>";
+  h.push('<div class="scr ch" id="ph-chat"><div class="ch-top"><span>‹</span><span>家人群(5)</span><span>···</span></div>' +
+    '<div class="ch-body"><div class="msg"><i style="background:#d35d6e">女</i><p><span class="nm">女儿</span>妈，周末想吃什么？</p></div>' +
+    '<div class="msg"><i style="background:#4a7bd0">儿</i><p><span class="nm">儿子</span>我周六有空</p></div>' +
+    '<div class="msg me ch-v" id="ch-v"><i style="background:#c86b4a">妈</i><p>4″ <svg viewBox="0 0 24 24" fill="none" stroke="#1d3a12" stroke-width="2" stroke-linecap="round"><path d="M8 9a4 4 0 0 1 0 6M11.5 6.5a7.5 7.5 0 0 1 0 11M15 4a11 11 0 0 1 0 16"/></svg></p></div></div>' +
+    '<div class="ch-bar"><span class="ch-ic" id="ch-vo"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"><path d="M9 9.5a3.5 3.5 0 0 1 0 5M12.5 7a7 7 0 0 1 0 10M16 4.5a10.5 10.5 0 0 1 0 15"/></svg></span>' +
+    '<span class="ch-in"></span><span class="ch-hold" id="ch-hold">按住 说话</span>' +
+    '<span class="ch-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M8.5 14a4.5 4.5 0 0 0 7 0"/></svg></span>' +
+    '<span class="ch-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"><path d="M12 7v10M7 12h10"/></svg></span></div>' +
+    '<div class="ring" id="ch-ring" style="left:' + VOICE_BTN.x + "em;top:" + VOICE_BTN.y + 'em"></div>' +
+    '<div class="ch-rec" id="ch-rec"><div class="rec-box"><div class="rec-waves" id="rec-waves">' + bars + '</div><div class="rec-t" id="rec-t">0:01</div></div><div class="rec-hint">上滑 取消</div><div class="rec-foot"><span>松开 发送</span></div></div></div>');
+  h.push('<div class="touch" id="ph-touch"></div>');
+  screen.innerHTML = h.join("");
+
+  var $ = function (id) { return document.getElementById(id); };
+  var el = {
+    phone: $("sc-phone"), watch: $("sc-watch"), bar: $("ph-bar"), lock: $("ph-lock"), pinwrap: $("ph-pinwrap"), pin: $("ph-pin"),
+    dots: $("pin-d").children, perr: $("pin-e"), home: $("ph-home"), list: $("ph-list"), rows: $("wl-rows"),
+    chat: $("ph-chat"), cv: $("ch-v"), ring: $("ch-ring"), hold: $("ch-hold"), rec: $("ch-rec"), recT: $("rec-t"),
+    waves: $("rec-waves").children, touch: $("ph-touch"), wtouch: $("sc-wtouch"), wbtn: $("sc-wbtn"), sent: $("sc-sent"),
+    kicker: $("sc-kicker"), title: $("sc-title"), steps: $("sc-steps"), wsteps: $("sc-wsteps"), sum: $("sc-sum"),
+    count: $("sc-count"), touches: $("sc-touches"), meter: $("sc-meter"), sub: $("sc-sub")
+  };
+  var face = window.TJFace ? window.TJFace($("sc-face"), "gold") : null;
+
+  var COPY = {
+    phone: { k: "What it takes Mom to send you one voice message", t: "On a phone: six steps. Every time." },
+    watch: { k: "The same message on 说话", t: "One press. Then she just talks." },
+    sum: { k: "Six steps, or one press", t: "Which one would you rather give her?" }
+  };
+  var QUOTE = "“Coming home for dinner this weekend? I’m making dumplings.”";
+  var USER = "你：周末回来吃饭吗？我包饺子。", REPLY = "好的，已经发给家人了。";
+
+  if (staticMode) {
+    el.wsteps.hidden = false; el.sum.hidden = false;
+    if (face) face.draw({ t: 2, status: "待命", user: USER, reply: REPLY, cy: 205, R: 72 });
+    el.sent.classList.add("on");
+    return;
+  }
+
+  // ------------------------------------------------------------------ helpers
+  function clamp(x, a, b) { return x < a ? a : x > b ? b : x; }
+  function seg(p, a, b) { return clamp((p - a) / (b - a), 0, 1); }
+  function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function vis(e, o) { e.style.visibility = o > 0.001 ? "visible" : "hidden"; e.style.opacity = o.toFixed(3); }
+  var lastText = {};
+  function text(e, key, v) { if (lastText[key] !== v) { lastText[key] = v; e.textContent = v; } }
+  function cls(e, c, on) { if (e.classList.contains(c) !== !!on) e.classList.toggle(c, !!on); }
+  // a finger path: [[q, x, y, down], ...] -> where the finger is at q
+  function finger(path, q) {
+    if (q < path[0][0] || q > path[path.length - 1][0]) return null;
+    for (var i = 0; i < path.length - 1; i++) {
+      var a = path[i], b = path[i + 1];
+      if (q >= a[0] && q <= b[0]) {
+        var f = b[0] > a[0] ? ease((q - a[0]) / (b[0] - a[0])) : 1;
+        return { x: lerp(a[1], b[1], f), y: lerp(a[2], b[2], f), down: !!(a[3] && b[3]) };
+      }
+    }
+    var l = path[path.length - 1];
+    return { x: l[1], y: l[2], down: !!l[3] };
+  }
+  function place(t, f) {
+    if (!f) { vis(t, 0); return; }
+    vis(t, 1);
+    t.style.left = f.x.toFixed(2) + "em"; t.style.top = f.y.toFixed(2) + "em";
+    cls(t, "down", f.down);
+  }
+  // a tap: move there, press briefly at q0..q0+0.02 (in segment units)
+  function tapPath(from, to, q0, len) {
+    len = len || 0.05;
+    return [[q0 - len, from.x, from.y, 0], [q0, to.x, to.y, 0], [q0 + 0.001, to.x, to.y, 1], [q0 + 0.022, to.x, to.y, 1], [q0 + 0.023, to.x, to.y, 0]];
+  }
+
+  // ------------------------------------------------------------------ the timeline (fractions of the scroll)
+  var S = { unlock: [0.04, 0.25], home: [0.25, 0.34], list: [0.34, 0.46], voice: [0.46, 0.53], hold: [0.53, 0.63], send: [0.63, 0.68],
+            swap: [0.68, 0.73], watch: [0.73, 0.89], sum: [0.89, 1] };
+  var WRONG = "190531", RIGHT = "190513";
+  var tapsQ = [];  // unlock: when each digit is tapped (local q)
+  for (var i = 0; i < 6; i++) tapsQ.push(0.2 + i * 0.045);
+  for (i = 0; i < 6; i++) tapsQ.push(0.6 + i * 0.045);
+  var unlockPath = [[0.02, 14, 57.5, 0], [0.03, 14, 57.5, 1], [0.1, 14, 44, 1], [0.105, 14, 44, 0]];
+  var prev = { x: 14, y: 44 };
+  var pinSeq = WRONG + RIGHT;
+  for (i = 0; i < 12; i++) {
+    var kp2 = keyPos(pinSeq.charAt(i));
+    var tp = tapsQ[i];
+    unlockPath.push([tp - 0.03, prev.x, prev.y, 0], [tp, kp2.x, kp2.y, 0], [tp + 0.001, kp2.x, kp2.y, 1], [tp + 0.012, kp2.x, kp2.y, 1], [tp + 0.013, kp2.x, kp2.y, 0]);
+    prev = kp2;
+  }
+  unlockPath.push([0.9, prev.x, prev.y, 0]);
+  var homePath = [[0, 14, 48, 0], [0.18, COLX[0], ROWY[1], 0], [0.36, COLX[3], ROWY[2], 0], [0.52, COLX[1], ROWY[4], 0], [0.7, WECHAT.x, WECHAT.y, 0],
+                  [0.701, WECHAT.x, WECHAT.y, 1], [0.76, WECHAT.x, WECHAT.y, 1], [0.761, WECHAT.x, WECHAT.y, 0], [0.82, WECHAT.x, WECHAT.y, 0]];
+  var famY = LIST_TOP + FAMILY_ROW * ROW_H + ROW_H / 2 - LIST_SCROLL;
+  var listPath = [[0.02, 14, 49, 0], [0.04, 14, 49, 1], [0.42, 14, 22, 1], [0.43, 14, 22, 0], [0.58, 15, famY, 0], [0.581, 15, famY, 1], [0.64, 15, famY, 1], [0.641, 15, famY, 0], [0.7, 15, famY, 0]];
+  var voicePath = [[0, 14, 40, 0], [0.45, VOICE_BTN.x + 0.3, VOICE_BTN.y - 0.2, 0], [0.5, VOICE_BTN.x, VOICE_BTN.y, 0], [0.501, VOICE_BTN.x, VOICE_BTN.y, 1], [0.56, VOICE_BTN.x, VOICE_BTN.y, 1], [0.561, VOICE_BTN.x, VOICE_BTN.y, 0], [0.75, VOICE_BTN.x, VOICE_BTN.y, 0]];
+  var holdPath = [[0, VOICE_BTN.x, VOICE_BTN.y, 0], [0.12, HOLD.x, HOLD.y, 0], [0.15, HOLD.x, HOLD.y, 1], [1, HOLD.x, HOLD.y, 1]];
+  var sendPath = [[0, HOLD.x, HOLD.y, 0], [0.35, HOLD.x, HOLD.y + 1, 0]];
+
+  // touches so far (a swipe counts as one touch)
+  function touchesAt(p) {
+    var n = 0, q;
+    q = seg(p, S.unlock[0], S.unlock[1]);
+    if (q >= 0.1) n++;
+    for (var i = 0; i < 12; i++) if (q >= tapsQ[i]) n++;
+    if (seg(p, S.home[0], S.home[1]) >= 0.7) n++;
+    q = seg(p, S.list[0], S.list[1]);
+    if (q >= 0.42) n++;
+    if (q >= 0.58) n++;
+    if (seg(p, S.voice[0], S.voice[1]) >= 0.5) n++;
+    if (seg(p, S.hold[0], S.hold[1]) >= 0.15) n++;
+    return n;
+  }
+  var TOTAL_TOUCHES = touchesAt(1);
+  $("sum-touch").textContent = TOTAL_TOUCHES + " touches";
+
+  // ------------------------------------------------------------------ draw one moment
+  var t = 0, wq = 0;
+  function render(p) {
+    var phoneOn = p < S.swap[1], step = -1;
+    // copy column
+    var phase = p < S.swap[0] + (S.swap[1] - S.swap[0]) / 2 ? "phone" : p < S.sum[0] ? "watch" : "sum";
+    text(el.kicker, "k", COPY[phase].k); text(el.title, "t", COPY[phase].t);
+    el.steps.hidden = phase !== "phone"; el.wsteps.hidden = phase !== "watch"; el.sum.hidden = phase !== "sum";
+    el.meter.style.visibility = phase === "sum" ? "hidden" : "visible";
+
+    if (p < S.home[0]) step = p >= S.unlock[0] ? 0 : -1;
+    else if (p < S.list[0]) step = 1; else if (p < S.voice[0]) step = 2; else if (p < S.hold[0]) step = 3;
+    else if (p < S.send[0]) step = 4; else step = 5;
+    for (var i = 0; i < 6; i++) { cls(el.steps.children[i], "on", i === step || (step === -1 && i === 0)); cls(el.steps.children[i], "done", i < step); }
+    var touches = touchesAt(p);
+    if (phase === "phone") {
+      text(el.count, "c", "Step " + Math.max(1, step + 1) + " of 6");
+      text(el.touches, "n", touches + (touches === 1 ? " touch" : " touches"));
+    }
+
+    // ---------------- phone
+    if (phoneOn) {
+      var sq = seg(p, S.swap[0], S.swap[1]);
+      vis(el.phone, 1 - ease(sq));
+      el.phone.style.transform = "translateX(" + (-ease(sq) * 40).toFixed(1) + "%) scale(" + (1 - 0.08 * ease(sq)).toFixed(3) + ")";
+    } else vis(el.phone, 0);
+
+    var qU = seg(p, S.unlock[0], S.unlock[1]), qH = seg(p, S.home[0], S.home[1]), qL = seg(p, S.list[0], S.list[1]);
+    var qV = seg(p, S.voice[0], S.voice[1]), qD = seg(p, S.hold[0], S.hold[1]), qS = seg(p, S.send[0], S.send[1]);
+    var f = null;
+    if (p < S.home[0]) {
+      // lock screen slides up as she swipes, then the passcode
+      var up = ease(seg(qU, 0.03, 0.12));
+      vis(el.lock, 1 - up); el.lock.style.transform = "translateY(" + (-up * 30).toFixed(1) + "%)";
+      var pinIn = seg(qU, 0.08, 0.14), pinOut = seg(qU, 0.9, 1);
+      vis(el.pinwrap, pinIn * (1 - pinOut));
+      var typed = 0;
+      for (i = 0; i < 12; i++) if (qU >= tapsQ[i] + 0.006) typed = i + 1;
+      var shown = typed <= 6 ? typed : typed - 6;
+      if (typed === 6 && qU >= 0.52) shown = 0;          // wrong: the dots clear
+      for (i = 0; i < 6; i++) cls(el.dots[i], "f", i < shown);
+      var shake = seg(qU, 0.46, 0.52);
+      el.pin.style.transform = shake > 0 && shake < 1 ? "translateX(" + (Math.sin(shake * Math.PI * 6) * 1.4 * (1 - shake)).toFixed(2) + "em)" : "";
+      vis(el.perr, qU >= 0.46 && qU < 0.6 ? 1 : 0);
+      for (var kk = 0; kk <= 9; kk++) cls($("k" + kk), "hit", false);
+      for (i = 0; i < 12; i++) if (qU >= tapsQ[i] && qU < tapsQ[i] + 0.014) cls($("k" + pinSeq.charAt(i)), "hit", true);
+      vis(el.home, ease(pinOut)); el.home.style.transform = "scale(" + (1.08 - 0.08 * ease(pinOut)).toFixed(3) + ")";
+      vis(el.list, 0); vis(el.chat, 0);
+      f = finger(unlockPath, qU);
+      cls(el.bar, "dark", false);
+    } else if (p < S.list[0]) {
+      vis(el.lock, 0); vis(el.pinwrap, 0);
+      var open = ease(seg(qH, 0.8, 1));
+      vis(el.home, 1 - open); el.home.style.transform = "scale(" + (1 + 0.25 * open).toFixed(3) + ")";
+      el.home.style.transformOrigin = (WECHAT.x / 28 * 100).toFixed(1) + "% " + (WECHAT.y / 60.6 * 100).toFixed(1) + "%";
+      cls($("app14"), "hit", qH >= 0.7 && qH < 0.78);
+      vis(el.list, open); el.list.style.transform = "scale(" + (0.6 + 0.4 * open).toFixed(3) + ")";
+      el.list.style.transformOrigin = el.home.style.transformOrigin;
+      el.rows.style.transform = "translateY(0)";
+      vis(el.chat, 0);
+      f = finger(homePath, qH);
+      cls(el.bar, "dark", open > 0.5);
+    } else if (p < S.voice[0]) {
+      vis(el.lock, 0); vis(el.pinwrap, 0); vis(el.home, 0);
+      var scroll = ease(seg(qL, 0.04, 0.5));
+      el.rows.style.transform = "translateY(" + (-scroll * LIST_SCROLL).toFixed(2) + "em)";
+      cls($("row" + FAMILY_ROW), "hit", qL >= 0.58 && qL < 0.72);
+      var go = ease(seg(qL, 0.72, 1));
+      vis(el.list, 1); el.list.style.transform = "translateX(" + (-go * 30).toFixed(1) + "%)";
+      vis(el.chat, go); el.chat.style.transform = "translateX(" + ((1 - go) * 100).toFixed(1) + "%)";
+      cls(el.chat, "voice", false); vis(el.cv, 0); vis(el.rec, 0); vis(el.ring, 0);
+      f = finger(listPath, qL);
+      cls(el.bar, "dark", true);
+    } else {
+      vis(el.lock, 0); vis(el.pinwrap, 0); vis(el.home, 0); vis(el.list, 0);
+      vis(el.chat, 1); el.chat.style.transform = "";
+      cls(el.bar, "dark", true);
+      if (p < S.hold[0]) {
+        var ringT = seg(qV, 0.2, 0.62);
+        vis(el.ring, ringT > 0 && ringT < 1 ? Math.sin(ringT * Math.PI) : 0);
+        el.ring.style.transform = "scale(" + (1.5 - 0.5 * ringT).toFixed(3) + ")";
+        cls(el.chat, "voice", qV >= 0.56);
+        vis(el.rec, 0); vis(el.cv, 0);
+        f = finger(voicePath, qV);
+      } else if (p < S.send[0]) {
+        vis(el.ring, 0);
+        cls(el.chat, "voice", true);
+        var rec = qD >= 0.15 ? 1 : 0;
+        vis(el.rec, rec); cls(el.hold, "hit", rec);
+        text(el.recT, "rt", "0:0" + Math.min(4, 1 + Math.floor(seg(qD, 0.15, 0.95) * 4)));
+        vis(el.cv, 0);
+        f = finger(holdPath, qD);
+      } else {
+        vis(el.ring, 0); vis(el.rec, 0); cls(el.hold, "hit", false); cls(el.chat, "voice", true);
+        var pop = seg(qS, 0.05, 0.35);
+        vis(el.cv, pop); el.cv.style.transform = "scale(" + (0.6 + 0.4 * ease(pop)).toFixed(3) + ")";
+        f = finger(sendPath, qS);
+      }
+    }
+    place(el.touch, phoneOn ? f : null);
+
+    // captions under the device
+    var sub = "";
+    if (p >= S.hold[0] + 0.15 * (S.hold[1] - S.hold[0]) && p < S.send[1]) sub = QUOTE;
+    if (p >= S.unlock[0] && seg(p, S.unlock[0], S.unlock[1]) >= 0.46 && seg(p, S.unlock[0], S.unlock[1]) < 0.6) sub = "Wrong passcode. Start again.";
+    // ---------------- watch
+    var wIn = ease(seg(p, S.swap[0] + 0.01, S.swap[1]));
+    vis(el.watch, wIn);
+    el.watch.style.transform = "translateY(" + ((1 - wIn) * 8).toFixed(1) + "%) scale(" + (0.92 + 0.08 * wIn).toFixed(3) + ")";
+    wq = seg(p, S.watch[0], S.watch[1]);
+    var wstep = wq < 0.12 ? 0 : wq < 0.86 ? 1 : 2;
+    for (i = 0; i < 3; i++) { cls(el.wsteps.children[i], "on", i === wstep); cls(el.wsteps.children[i], "done", i < wstep); }
+    if (phase === "watch") { text(el.count, "c", "1 press"); text(el.touches, "n", "nothing to unlock"); }
+    var wf = finger([[0, 0, 0, 0], [0.09, 0, 0, 0], [0.091, 0, 0, 1], [0.16, 0, 0, 1], [0.161, 0, 0, 0], [0.24, 0, 0, 0]], wq);
+    vis(el.wtouch, p >= S.swap[1] && wf ? (wq < 0.04 ? wq / 0.04 : wq > 0.2 ? (0.24 - wq) / 0.04 : 1) : 0);
+    cls(el.wtouch, "down", !!(wf && wf.down)); cls(el.wbtn, "down", !!(wf && wf.down));
+    cls(el.sent, "on", p >= S.watch[0] && wq >= 0.86);
+    if (p >= S.watch[0] && wq > 0.14 && wq < 0.6) sub = QUOTE;
+    text(el.sub, "s", sub);
+  }
+
+  function drawFace(dt) {
+    if (!face) return;
+    var status = "待命", user = "", reply = "", lis = 0, lvl = 0;
+    if (wq >= 0.12) {
+      var uq = seg(wq, 0.15, 0.52), rq = seg(wq, 0.58, 0.84);
+      var un = Math.floor(uq * (USER.length - 2));
+      user = un > 0 ? USER.slice(0, 2 + un) + (uq < 1 ? "…" : "") : "";
+      if (wq < 0.55) { status = "聆听中..."; lis = wq > 0.15 && wq < 0.52 ? window.TJFace.syll(t, 4.6, 3) : 0; }
+      else if (wq < 0.86) { status = "说话中..."; reply = REPLY.slice(0, Math.ceil(rq * REPLY.length)); lvl = rq > 0 && rq < 1 ? 0.35 + 0.65 * window.TJFace.syll(t, 5.4, 11) : 0; }
+      else { status = "待命"; reply = REPLY; }
+    }
+    var has = !!(user || reply);
+    face.draw({ t: t, dt: dt, cy: has ? 205 : 262, R: has ? 72 : 86, lvl: lvl, lis: lis, status: status, user: user, reply: reply });
+  }
+
+  // ------------------------------------------------------------------ scroll -> progress, smoothed
+  var target = 0, shown = -1, running = false, inView = false, last = 0;
+  function measure() {
+    var r = track.getBoundingClientRect();
+    var stage = track.firstElementChild.getBoundingClientRect().height || window.innerHeight;
+    var total = r.height - stage;
+    target = total > 0 ? clamp((56 - r.top) / total, 0, 1) : 0;
+  }
+  function frame(ts) {
+    var dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016;
+    last = ts; t += dt;
+    measure();
+    if (shown < 0) shown = target;
+    shown += (target - shown) * Math.min(1, dt * 9);
+    if (Math.abs(target - shown) < 0.0004) shown = target;
+    render(shown);
+    // keep the bars of the recorder moving
+    if (el.rec.style.visibility === "visible") {
+      for (var i = 0; i < el.waves.length; i++) {
+        var v = 0.35 + 0.65 * window.TJFace.syll(t + i * 0.13, 5, i);
+        el.waves[i].style.height = (0.6 + 3.2 * v).toFixed(2) + "em";
+      }
+    }
+    if (el.watch.style.visibility === "visible") drawFace(dt);
+    if (inView) requestAnimationFrame(frame); else { running = false; last = 0; }
+  }
+  new IntersectionObserver(function (es) {
+    inView = es[0].isIntersecting;
+    if (inView && !running) { running = true; requestAnimationFrame(frame); }
+  }, { rootMargin: "100px 0px" }).observe(track);
+  measure(); shown = target; render(shown);
+})();
+</script>
+
+<script>
+/* The conversation as a short film: Mom asks on her watch, you hear her on your phone,
+   you answer by holding one button, and her watch plays your voice. */
+(function () {
+  "use strict";
+  var stage = document.getElementById("st-stage");
+  var scr = document.getElementById("st-screen");
+  if (!stage || !scr) return;
+  var reduce = false;
+  try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+  var staticMode = reduce || !("IntersectionObserver" in window) || !window.requestAnimationFrame;
+
+  var PLAY = '<svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 24 24" fill="#fff"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>';
+  var MIC = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>';
+  scr.innerHTML =
+    '<div class="ph-island"></div><div class="ph-bar dark"><span>18:46</span><div>' +
+    '<svg viewBox="0 0 20 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="5" y="5.5" width="3" height="6.5" rx=".8"/><rect x="10" y="3" width="3" height="9" rx=".8"/><rect x="15" y="0" width="3" height="12" rx=".8"/></svg>' +
+    '<svg viewBox="0 0 26 12"><rect x=".8" y=".8" width="21" height="10.4" rx="3" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".5"/><rect x="2.6" y="2.6" width="14" height="6.8" rx="1.6" fill="currentColor"/></svg></div></div>' +
+    '<div class="fp-banner" id="fp-banner"><i></i><b><span>说话 · 妈妈发来一条语音</span></b><small><span>周末回来吃饭吗？我包饺子。</span></small></div>' +
+    '<div class="fp-top"><div class="fp-brand"><i></i><span>说话</span></div><div class="fp-pills"><b><span>EN</span></b><b><span>⚙</span></b></div></div>' +
+    '<div class="fp-hero"><div class="fp-sphere" id="fp-sphere"></div><div class="fp-h1"><span>妈妈的留言</span><small><i></i>妈妈的手表在线</small></div></div>' +
+    '<div class="fp-list"><div class="fp-day">今天</div>' +
+      '<div class="fp-card mine" id="fp-reply"><div class="fp-play">' + PLAY + '</div><div class="fp-title"><small>你的回复 · 女儿</small><span>好！周六中午到，带孩子一起回来。</span></div>' +
+        '<div class="fp-meta"><div class="fp-bar"><b></b></div><em>0:04</em></div><div class="fp-state" id="fp-state"><span></span></div></div>' +
+      '<div class="fp-card" id="fp-new"><div class="fp-play" id="fp-play">' + PLAY + '</div><div class="fp-title"><span>周末回家吃饭</span></div>' +
+        '<div class="fp-meta"><div class="fp-bar"><b id="fp-bar"></b></div><em>0:04</em></div><div class="fp-said"><span>周末回来吃饭吗？我包饺子。</span></div><div class="fp-new" id="fp-newtag"><span>新留言</span></div></div>' +
+      '<div class="fp-card"><div class="fp-play">' + PLAY + '</div><div class="fp-title"><span>明天要不要带伞</span></div>' +
+        '<div class="fp-meta"><div class="fp-bar"><b></b></div><em>0:03</em></div><div class="fp-said"><span>明天要不要带伞出门</span></div></div>' +
+    '</div>' +
+    '<div class="fp-comp"><div class="fp-who"><span>以「<b>女儿</b>」的身份回复</span></div><div class="fp-talk" id="fp-talk"><span>按住 回话给妈妈</span></div></div>' +
+    '<div class="fp-rec" id="fp-rec"><div><div class="fp-ring" id="fp-ring">' + MIC + '</div><div class="fp-rect"><span id="fp-rect">0:01</span></div><div class="fp-rech"><span>松开 发送 · 上滑 取消</span></div></div></div>' +
+    '<div class="fp-toast" id="fp-toast"><span>已发出，妈妈的手表马上会播放</span></div>' +
+    '<div class="touch" id="st-touch"></div>';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var el = {
+    banner: $("fp-banner"), sphere: $("fp-sphere"), reply: $("fp-reply"), state: $("fp-state").firstChild, card: $("fp-new"),
+    play: $("fp-play"), bar: $("fp-bar"), newtag: $("fp-newtag").firstChild, talk: $("fp-talk"), rec: $("fp-rec"), ring: $("fp-ring"),
+    rect: $("fp-rect"), toast: $("fp-toast"), touch: $("st-touch"), wtouch: $("st-wtouch"), wbtn: $("st-wbtn"),
+    ripple: $("st-ripple").children, dot: $("st-dot"), arc: $("st-arc"), svg: $("st-path"), cap: $("st-cap"), end: $("st-end"),
+    playBtn: $("st-play"), chapters: $("st-chapters").children, progress: $("st-progress")
+  };
+  var face = window.TJFace ? window.TJFace($("st-face"), "gold") : null;
+  var syll = window.TJFace ? window.TJFace.syll : function () { return 0; };
+
+  // ------------------------------------------------------------------ layout: 1 stage unit = 1% of its width
+  var tall = false;
+  function layout() {
+    var w = stage.clientWidth || 800;
+    tall = w < 620;
+    stage.classList.toggle("tall", tall);
+    stage.style.fontSize = (w / 100).toFixed(3) + "px";
+    var H = tall ? 150 : 56.25;
+    el.svg.setAttribute("viewBox", "0 0 100 " + H);
+    el.arc.setAttribute("d", tall ? "M 68 42 C 94 54, 94 80, 69 90" : "M 35 15 C 43 3, 55 3, 63 11");
+    el.arc.setAttribute("stroke-width", tall ? ".6" : ".35");
+  }
+  layout();
+  if ("ResizeObserver" in window) new ResizeObserver(layout).observe(stage);
+  else window.addEventListener("resize", layout);
+
+  // ------------------------------------------------------------------ helpers
+  function clamp(x, a, b) { return x < a ? a : x > b ? b : x; }
+  function seg(t, a, b) { return clamp((t - a) / (b - a), 0, 1); }
+  function ease(x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+  function lerp(a, b, f) { return a + (b - a) * f; }
+  function vis(e, o) { e.style.visibility = o > 0.001 ? "visible" : "hidden"; e.style.opacity = o.toFixed(3); }
+  var last = {};
+  function text(e, k, v) { if (last[k] !== v) { last[k] = v; e.textContent = v; } }
+  function cls(e, c, on) { if (e.classList.contains(c) !== !!on) e.classList.toggle(c, !!on); }
+
+  var T = 30;
+  var USER = "你：周末回来吃饭吗？我包饺子。", ACK = "好的，已经发给家人了。", BACK = "女儿：好！周六中午到，带孩子一起回来。";
+  var CAPS = [
+    [1.2, "“Coming home for dinner this weekend? I’m making dumplings.”"],
+    [4.6, "The watch tells her it’s sent."],
+    [6.8, "Her voice arrives on your phone."],
+    [9.3, "You hear her real voice, with the words written out."],
+    [12.8, "“Yes! Saturday at noon, and we’re bringing the kids.”"],
+    [16.5, "Sent to her watch."],
+    [18, "Her watch chimes and says who it’s from."],
+    [19.8, "Then it plays your voice, with your words on screen."],
+    [23.6, "One press, and she can answer back."],
+    [25.5, ""]
+  ];
+  var BANNER = { x: 14, y: 4.8 }, TALK = { x: 14, y: 55.8 };
+
+  // ------------------------------------------------------------------ one moment of the film
+  var wstate = {};
+  function render(t) {
+    var ch = t < 6.8 ? 0 : t < 12.8 ? 1 : t < 18 ? 2 : 3;
+    for (var i = 0; i < 4; i++) cls(el.chapters[i], "on", i === ch);
+    el.progress.style.width = (t / T * 100).toFixed(2) + "%";
+    var cap = "";
+    for (i = 0; i < CAPS.length; i++) if (t >= CAPS[i][0]) cap = CAPS[i][1];
+    text(el.cap, "cap", cap);
+    cls(el.end, "on", t >= 25.5);
+
+    // ---- the watch
+    var down = t >= 1.2 && t < 1.45;
+    vis(el.wtouch, t > 0.6 && t < 2 ? Math.min(1, (t - 0.6) / 0.3, (2 - t) / 0.3) : 0);
+    cls(el.wtouch, "down", down); cls(el.wbtn, "down", down);
+    var w = { status: "待命", user: "", reply: "", lis: 0, lvl: 0, think: 0, dim: 1, accent: false };
+    if (t >= 1.45 && t < 4.6) {
+      w.status = "聆听中...";
+      var uq = seg(t, 1.6, 4.4), un = Math.floor(uq * (USER.length - 2));
+      w.user = un > 0 ? USER.slice(0, 2 + un) + (uq < 1 ? "…" : "") : "";
+      w.lis = uq > 0 && uq < 1 ? syll(t, 4.6, 3) : 0;
+    } else if (t >= 4.6 && t < 7.4) {
+      w.user = USER;
+      if (t < 4.9) { w.status = "思考中..."; w.think = 1; }
+      else {
+        var aq = seg(t, 4.9, 6.4);
+        w.status = t < 6.6 ? "说话中..." : "待命";
+        w.reply = ACK.slice(0, Math.ceil(aq * ACK.length));
+        w.lvl = aq > 0 && aq < 1 ? 0.35 + 0.65 * syll(t, 5.6, 11) : 0;
+      }
+    } else if (t >= 7.4 && t < 18) {
+      w.dim = 1 - 0.45 * seg(t, 10.5, 11.5);          // the screen dims while it waits
+    } else if (t >= 18 && t < 23.6) {
+      w.status = "女儿回话了"; w.accent = true;
+      w.dim = lerp(0.55, 1, seg(t, 18, 18.3));
+      if (t >= 18.4 && t < 19.6) w.lvl = 0.3 + 0.6 * syll(t, 5, 7);   // "女儿回话了" spoken first
+      var rq = seg(t, 19.8, 23.3);
+      if (t >= 19.8) {
+        w.reply = BACK.slice(0, Math.max(3, Math.ceil(rq * BACK.length)));
+        w.lvl = rq < 1 ? 0.35 + 0.65 * syll(t, 5.2, 13) : 0;
+      }
+    } else if (t >= 23.6) {
+      w.status = "按一下按钮，就能回话"; w.accent = true;
+    }
+    for (i = 0; i < 3; i++) {
+      var rp = seg(t, 18 + i * 0.25, 19.2 + i * 0.25);
+      vis(el.ripple[i], rp > 0 && rp < 1 ? (1 - rp) * 0.8 : 0);
+      el.ripple[i].style.transform = "scale(" + (1 + rp * 0.18).toFixed(3) + ")";
+    }
+    wstate = w;
+
+    // ---- the dot between them
+    var go = seg(t, 6.6, 8), back = seg(t, 16.6, 18);
+    var f = go > 0 && go < 1 ? ease(go) : back > 0 && back < 1 ? 1 - ease(back) : -1;
+    if (f >= 0) {
+      var L = el.arc.getTotalLength(), pt = el.arc.getPointAtLength(L * f);
+      el.dot.style.left = pt.x + "em"; el.dot.style.top = pt.y + "em";
+      vis(el.dot, 1); cls(el.dot, "you", back > 0);
+      el.dot.style.fontSize = tall ? "1.8em" : "1em";
+    } else vis(el.dot, 0);
+
+    // ---- the phone
+    var bIn = ease(seg(t, 8, 8.35)), bOut = ease(seg(t, 9.3, 9.6));
+    el.banner.style.transform = "translateY(" + (-140 + 140 * bIn + -140 * bOut).toFixed(1) + "%)";
+    var cardIn = seg(t, 9.35, 9.75);
+    el.card.style.display = t >= 9.35 ? "" : "none";
+    vis(el.card, cardIn); el.card.style.transform = "scale(" + (0.94 + 0.06 * ease(cardIn)).toFixed(3) + ")";
+    var playing = t >= 9.6 && t < 12.6;
+    cls(el.play, "on", playing);
+    if (last.pp !== playing) { last.pp = playing; el.play.innerHTML = playing ? PAUSE : PLAY; }
+    el.bar.style.width = (seg(t, 9.6, 12.6) * 100).toFixed(1) + "%";
+    text(el.newtag, "nt", t >= 9.8 ? "✓ 家人已听" : "新留言");
+    cls(el.newtag.parentNode, "heard", t >= 9.8);
+    cls(el.sphere, "glow", playing);
+    var recOn = t >= 13.25 && t < 16.4;
+    vis(el.rec, recOn ? 1 : 0);
+    cls(el.talk, "down", t >= 13.2 && t < 16.4);
+    text(el.rect, "rt", "0:0" + Math.min(3, 1 + Math.floor(seg(t, 13.25, 16.3) * 3)));
+    if (recOn) el.ring.style.setProperty("--lvl", (1 + 0.4 * syll(t, 5, 5)).toFixed(3));
+    vis(el.toast, t >= 16.5 && t < 18.3 ? Math.min(1, (t - 16.5) / 0.2, (18.3 - t) / 0.3) : 0);
+    el.toast.style.transform = "translate(-50%, " + (t >= 16.5 && t < 16.8 ? -2 + 2 * seg(t, 16.5, 16.8) : 0).toFixed(2) + "em)";
+    var rIn = seg(t, 16.6, 17);
+    el.reply.style.display = t >= 16.6 ? "" : "none";
+    vis(el.reply, rIn); el.reply.style.transform = "scale(" + (0.94 + 0.06 * ease(rIn)).toFixed(3) + ")";
+    text(el.state, "st", t < 18 ? "◌ 等妈妈的手表接收" : t < 23.6 ? "◌ 正在手表上播放…" : "✓ 已在妈妈的手表上播放 18:47");
+    cls(el.state.parentNode, "ok", t >= 23.6);
+
+    // the finger on the phone
+    var fp = null;
+    if (t >= 8.6 && t < 9.7) fp = { x: lerp(18, BANNER.x, ease(seg(t, 8.6, 9.1))), y: lerp(30, BANNER.y, ease(seg(t, 8.6, 9.1))), d: t >= 9.15 && t < 9.3, o: Math.min(1, (t - 8.6) / 0.2, (9.7 - t) / 0.3) };
+    else if (t >= 12.6 && t < 16.9) fp = { x: TALK.x, y: lerp(40, TALK.y, ease(seg(t, 12.6, 13.15))), d: t >= 13.2 && t < 16.4, o: Math.min(1, (t - 12.6) / 0.25, (16.9 - t) / 0.4) };
+    if (fp) {
+      vis(el.touch, fp.o);
+      el.touch.style.left = fp.x.toFixed(2) + "em"; el.touch.style.top = fp.y.toFixed(2) + "em";
+      cls(el.touch, "down", fp.d);
+    } else vis(el.touch, 0);
+  }
+  function drawFace(t, dt) {
+    if (!face) return;
+    var w = wstate, has = !!(w.user || w.reply);
+    face.draw({ t: t, dt: dt, cy: has ? 205 : 262, R: has ? 72 : 86, lvl: w.lvl, lis: w.lis, think: w.think,
+                status: w.status, accent: w.accent, user: w.user, reply: w.reply, dim: w.dim });
+  }
+
+  // ------------------------------------------------------------------ playing
+  var t = 0, playing = !staticMode, userPaused = false, inView = false, raf = 0, lastTs = 0, clock = 0;
+  var STILLS = [3.6, 10.6, 14.6, 21.6];
+  function setPlayIcon() {
+    el.playBtn.innerHTML = playing ? '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>'
+                                   : '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
+    el.playBtn.setAttribute("aria-label", playing ? "Pause" : "Play");
+  }
+  function frame(ts) {
+    raf = 0;
+    var dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0.016;
+    lastTs = ts; clock += dt;
+    if (playing) { t += dt; if (t >= T) t = 0; }
+    render(t); drawFace(clock, dt);
+    if (inView) raf = requestAnimationFrame(frame); else lastTs = 0;
+  }
+  function kick() { if (!raf && inView) { raf = requestAnimationFrame(frame); } }
+  el.playBtn.addEventListener("click", function () {
+    playing = !playing; userPaused = !playing;
+    if (playing && t >= T - 0.05) t = 0;
+    setPlayIcon(); kick();
+  });
+  Array.prototype.forEach.call(el.chapters, function (b, i) {
+    b.addEventListener("click", function () {
+      if (staticMode) { t = STILLS[i]; render(t); drawFace(t, 0); return; }
+      t = parseFloat(b.getAttribute("data-at")) + 0.01; playing = true; userPaused = false; setPlayIcon(); kick();
+    });
+  });
+
+  if (staticMode) {
+    t = STILLS[3]; render(t); drawFace(t, 0);
+    return;
+  }
+  setPlayIcon();
+  stage.tjSeek = function (x) { t = x; playing = false; userPaused = true; setPlayIcon(); kick(); };  // for checking single frames
+  new IntersectionObserver(function (es) {
+    inView = es[0].isIntersecting;
+    if (inView) { if (!userPaused) playing = true; setPlayIcon(); kick(); }
+  }, { threshold: 0.35 }).observe(stage);
+  render(0); drawFace(0, 0);
 })();
 </script>
 
