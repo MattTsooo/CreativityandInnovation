@@ -61,12 +61,34 @@ figure { margin: 0; }
 .about .in { max-width: 760px; }
 .about h1 { margin: 0; font: 700 clamp(38px, 5.5vw, 56px)/1.05 var(--body); letter-spacing: -0.02em; }
 .about .lede { margin: 22px 0 0; font-size: 23px; line-height: 1.5; color: #2c3740; }
-.about p { margin: 18px 0 0; font-size: 19px; color: #2c3740; }
-.about figure { margin: 40px 0 8px; }
-.about figure img { border-radius: 14px; width: 100%; }
+.about h2 { margin: 56px 0 0; font: 700 clamp(24px, 3vw, 30px)/1.2 var(--body); letter-spacing: -0.01em; text-wrap: balance; }
+.about p { margin: 16px 0 0; font-size: 19px; color: #2c3740; }
+.about figure { margin: 32px 0 8px; }
+.about figure img { border-radius: 14px; width: 100%; height: auto; }
+.about figure.dark img { background: #000; }
 .about figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
-.about .who { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); }
+.about .rule { margin: 26px 0 0; padding: 22px 26px; border-radius: 16px; background: var(--grid-pale); font-size: 22px; line-height: 1.45; color: var(--green-deep); font-weight: 700; }
+.about .stats { margin: 26px 0 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.about .stats div { padding: 20px 22px; border-radius: 16px; background: var(--band); }
+.about .stats b { display: block; font: 700 clamp(30px, 4vw, 40px)/1.05 var(--body); letter-spacing: -0.02em; color: var(--ink); }
+.about .stats span { display: block; margin-top: 8px; font-size: 16px; line-height: 1.45; color: var(--muted); }
+.about .next { margin: 16px 0 0; padding-left: 1.2em; font-size: 19px; color: #2c3740; }
+.about .next li + li { margin-top: 8px; }
+.about .who { margin-top: 64px; padding-top: 34px; border-top: 1px solid var(--line); }
+.about .who h2 { margin-top: 0; }
+.about .thanks { color: var(--muted); font-size: 17px; }
+.about .sources { margin: 44px 0 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.about .sources li + li { margin-top: 6px; }
+.about .sources b { display: block; margin-bottom: 6px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #7d8790; }
 .about .back { display: inline-block; margin-top: 36px; font-weight: 700; text-decoration: none; }
+@media (max-width: 640px) {
+  .about { padding-block: 48px 72px; }
+  .about .lede { font-size: 20px; }
+  .about p, .about .next { font-size: 17.5px; }
+  .about h2 { margin-top: 44px; }
+  .about .rule { font-size: 19px; padding: 18px 20px; }
+  .about .stats { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 
 <header class="nav">
@@ -85,15 +107,64 @@ figure { margin: 0; }
   <div class="in">
     <h1>About <span lang="zh-CN">说话</span></h1>
     <p class="lede"><span lang="zh-CN">说话</span> was inspired by a family visit to Guangdong, where my older relatives told me they didn’t need help with chores. What they missed was everyday conversation with their children, who now have busy lives of their own.</p>
+
+    <h2>How it started</h2>
+    <p>A relative of mine looked after his mother at home with the help of a caretaker. One day the caretaker had a heart attack while caring for her, and his mother was left on her own for hours. I have many older relatives in China, and I kept thinking about how much of an older person’s day depends on someone happening to be there.</p>
+    <p>My first idea was a robot that could help with chores and daily tasks at home. I assumed that was what older people needed. Then I asked my own relatives.</p>
+
+    <h2>What my relatives told me</h2>
+    <p>I visited my older relatives in Xiaolan, a town in Zhongshan, Guangdong, and asked them about their days: what they do, what is hard, and what they would actually want help with.</p>
     <figure>
       <img src="images/xiaolan-dinner.jpg" width="1200" height="900" alt="My relatives around a large round dinner table, several of them smiling and making peace signs.">
       <figcaption>Dinner with my relatives in Xiaolan, Guangdong.</figcaption>
     </figure>
-    <p>Most technology for older people is built to watch over them. I wanted to make something that helps them be heard: one button, their own voice, straight to their family.</p>
-    <p><span lang="zh-CN">说话</span> runs on an off-the-shelf watch and open-source voice software, with a new face, new screens, and a relay mode that sends your voice home instead of to a chatbot. Family can answer from a private web page, and the watch plays their voice back out loud.</p>
-    <div class="who">
-      <p><b>Matthew Tso</b> is a computer science and math student. With thanks to Emily Tsiang, my uncle David, and my relatives in Xiaolan.</p>
+    <p>None of them described housework as the problem. They run their own routines, look after their own health, and want to keep doing that. What came up instead was loneliness. Their children have work, partners, and children of their own, so long conversations and everyday company have become rare. Some of them already talk to Doubao, ByteDance’s AI chatbot, to get answers to questions and sometimes just to have someone to talk to.</p>
+
+    <h2>A large and growing group</h2>
+    <p>In Chinese, older people whose grown children have moved away are called <span lang="zh-CN">空巢老人</span> (kōngcháo lǎorén), “empty-nest elders.”</p>
+    <div class="stats">
+      <div><b>323 million</b><span>people in China were 60 or older at the end of 2025, 23% of the population.</span></div>
+      <div><b>More than half</b><span>of China’s older people live as empty nesters, according to the Ministry of Civil Affairs.</span></div>
     </div>
+    <p>Most of the “smart eldercare” technology I came across is built to watch over older people: radar that detects falls, smart mattresses, vital signs monitored around the clock. In Shenzhen I met my uncle David, a professor at the University of Macau who works with researchers building exactly this kind of system. That work matters, and it can save lives. But the people I talked to cared most about the other side: staying close to the people they love.</p>
+
+    <h2>A bridge, not a replacement</h2>
+    <p>The research I read pointed the same way. In a 2026 survey of people over 60 in Shanghai and Nantong, emotional support from family was strongly linked to how satisfied they were with life, and privacy was the one risk that lowered their trust in eldercare apps. Another 2026 study found empty-nest elders in Shandong already talking to AI chatbots for comfort and company.</p>
+    <p class="rule">If an older person is going to talk to a machine anyway, the machine should pass what they say on to the people who love them.</p>
+
+    <h2>Designing for one button</h2>
+    <p>Every decision about the watch came back to one question: could my relatives use it without anyone showing them how? That ruled out apps, typing, contact lists, passwords, and tracking. What’s left is one button. Press it and talk. Your words appear in large type as you speak, and the watch says out loud when the message has been sent.</p>
+    <p>The face took five drafts: a carrier pigeon, then a crane and a magpie, then a full moon and a cup of tea. The final one is drawn from the sound itself, a network of points that moves with the voice. It looks grown-up, it doesn’t pretend to be a person or a pet, and it shows at a glance whether the watch is listening, thinking, or talking.</p>
+    <figure>
+      <img src="images/neural-states.png" width="1812" height="580" alt="Four watch screens showing the face waiting, listening, thinking, and speaking, with the spoken words in large text.">
+      <figcaption>The final face in its four states: waiting, listening, thinking, and speaking.</figcaption>
+    </figure>
+
+    <h2>How it works</h2>
+    <p><span lang="zh-CN">说话</span> runs on an off-the-shelf ESP32-S3 watch with a 2.06-inch AMOLED screen, a microphone, and a speaker, using a modified version of xiaozhi, an open-source voice assistant. It connects over Wi-Fi to a small server on a computer at home, which turns speech into text and puts each message on a private family page with the recording, the transcript, and an English translation. Family can answer from that page by voice or by typing, and the watch plays the answer out loud. The recordings stay on the home computer instead of a company’s server.</p>
+
+    <h2>What’s next</h2>
+    <ul class="next">
+      <li>Putting the watch on a few relatives’ wrists for a week or two, with interviews before and after</li>
+      <li>A strap that is easier to fasten with stiff or shaky hands</li>
+      <li>Moving the server online, and a 4G version with a SIM card, so the watch works away from home Wi-Fi</li>
+    </ul>
+
+    <div class="who">
+      <h2>About me</h2>
+      <p>I’m Matthew Tso, a junior at New York University majoring in computer science and mathematics, with a focus on software engineering. I built <span lang="zh-CN">说话</span> while spending the fall 2026 semester at NYU Shanghai.</p>
+      <p class="thanks">With thanks to Emily Tsiang, who guided me through every stage of this project and pushed me to build on my background in tech; to my uncle David, for making time to talk with me in Shenzhen; to my relatives in Xiaolan, for their patience with all of my questions; and to the people behind the open-source xiaozhi projects the watch is built on.</p>
+    </div>
+
+    <ul class="sources">
+      <li><b>Sources</b></li>
+      <li>National Bureau of Statistics of China, <a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html" target="_blank" rel="noopener">statistical communiqué on 2025 national economic and social development</a>, 28 February 2026.</li>
+      <li>China Development Brief, <a href="https://chinadevelopmentbrief.org/reports/over-half-of-chinas-elderly-now-empty-nesters/" target="_blank" rel="noopener">“Over half of China’s elderly now ‘empty nesters’”</a>, 21 November 2022.</li>
+      <li>Liu, B., and Kassim, N. M. (2026). <a href="https://doi.org/10.3389/fpubh.2025.1714110" target="_blank" rel="noopener">Understanding older people’s intentions to use smart elderly care applications in China</a>. Frontiers in Public Health.</li>
+      <li>Jiao, F., Li, M. Y., Liu, M., and Zhang, Q. (2026). <a href="https://doi.org/10.1186/s12889-026-26283-x" target="_blank" rel="noopener">Addressing loneliness by AI chatbot: a qualitative study of empty-nest elderly</a>. BMC Public Health.</li>
+      <li><a href="https://github.com/78/xiaozhi-esp32" target="_blank" rel="noopener">xiaozhi-esp32</a> and <a href="https://github.com/xinnan-tech/xiaozhi-esp32-server" target="_blank" rel="noopener">xiaozhi-esp32-server</a>, the open-source projects the watch and server are built on.</li>
+    </ul>
+
     <a class="back" href="index.html">‹ Back to <span lang="zh-CN">说话</span></a>
   </div>
 </main>

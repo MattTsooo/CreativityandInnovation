@@ -300,7 +300,7 @@ figure { margin: 0; }
 /* ---------- scroll story: a phone's six steps, then one press ---------- */
 :root { --cjk: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
 .scrolly { position: relative; background: linear-gradient(180deg, var(--paper) 0%, #f2f6f3 50%, var(--paper) 100%); }
-.sc-track { position: relative; height: 940vh; }
+.sc-track { position: relative; height: 620vh; }
 .sc-stage { position: sticky; top: 56px; height: calc(100vh - 56px); height: calc(100svh - 56px); overflow: hidden; display: flex; align-items: center; }
 .sc-grid { width: 100%; height: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; }
 .sc-copy { min-width: 0; }
@@ -308,16 +308,23 @@ figure { margin: 0; }
 .sc-title { margin: 0; font: 700 clamp(30px, 3.9vw, 46px)/1.08 var(--body); letter-spacing: -0.02em; text-wrap: balance; }
 .sc-steps { list-style: none; counter-reset: s; margin: 24px 0 0; padding: 0; display: grid; gap: 2px; }
 .sc-steps li { counter-increment: s; position: relative; padding: 8px 12px 8px 48px; border-radius: 14px; color: #a1aaa5; transition: background-color .3s, color .3s; }
-.sc-steps li::before { content: counter(s); position: absolute; left: 12px; top: 9px; width: 25px; height: 25px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font-size: 13px; font-weight: 700; line-height: 1; }
+.sc-steps li::before { content: "1"; position: absolute; left: 12px; top: 9px; width: 25px; height: 25px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font-size: 13px; font-weight: 700; line-height: 1; }
 .sc-steps li > b { display: block; font-size: 18px; line-height: 1.4; }
 .sc-steps li > span { display: block; max-height: 0; overflow: hidden; opacity: 0; font-size: 15.5px; line-height: 1.4; color: var(--muted); transition: max-height .35s, opacity .35s; }
 .sc-steps li.on { background: #fff4e3; color: var(--ink); }
 .sc-steps li.on > span { max-height: 3em; opacity: 1; }
+.sc-steps li:nth-child(2)::before { content: "2"; } .sc-steps li:nth-child(3)::before { content: "3"; }
+.sc-steps li:nth-child(4)::before { content: "4"; } .sc-steps li:nth-child(5)::before { content: "5"; }
+.sc-steps li:nth-child(6)::before { content: "6"; }
 .sc-steps li.done { color: #5f6a64; }
 .sc-steps li.done::before { content: "✓"; border-color: transparent; background: #e9ede9; }
 .sc-watch-steps li.on { background: var(--grid-pale); }
 .sc-watch-steps li.ok.on::before, .sc-watch-steps li.ok.done::before { content: "✓"; background: var(--green); border-color: var(--green); color: #fff; }
-.sc-meter { margin: 18px 0 0 12px; display: flex; gap: 12px; font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sc-ctrl { margin: 18px 0 0 12px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; min-height: 34px; }
+.sc-meter { margin: 0; display: flex; gap: 12px; font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sc-btn { border: 1.5px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px; padding: 6px 14px; font: 600 14px/1.2 var(--body); cursor: pointer; }
+.sc-btn:hover { border-color: var(--grid); background: var(--grid-pale); }
+.sc-btn[hidden] { display: none; }
 .sc-meter span + span::before { content: "·"; margin-right: 12px; }
 .sc-meter b { color: var(--pen); }
 .sc-sum { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -454,7 +461,7 @@ figure { margin: 0; }
 .no-anim .sc-device { height: auto; padding: 20px 0; }
 .no-anim .sc-device .ph { display: none; }
 .no-anim .sc-device .sw { position: relative; opacity: 1; visibility: visible; }
-.no-anim .sc-meter, .no-anim .sc-sub { display: none; }
+.no-anim .sc-ctrl, .no-anim .sc-sub { display: none; }
 
 @media (max-width: 900px) {
   .sc-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 6px; align-items: stretch; padding-top: 14px; padding-bottom: 8px; }
@@ -466,7 +473,9 @@ figure { margin: 0; }
   .sc-steps li.on { display: block; }
   .sc-steps li > b { font-size: 16.5px; }
   .sc-steps li > span { font-size: 14.5px; }
-  .sc-meter { margin: 6px 0 0 10px; font-size: 13.5px; }
+  .sc-ctrl { margin: 6px 0 0 10px; gap: 10px; min-height: 30px; }
+  .sc-meter { font-size: 13.5px; }
+  .sc-btn { padding: 4px 11px; font-size: 13px; }
   .sc-sum { margin-top: 12px; gap: 10px; }
   .sc-sum > div { padding: 14px; }
   .sc-sum span { font-size: 14px; }
@@ -686,7 +695,11 @@ figure { margin: 0; }
             <div><b id="sum-phone">6 steps</b><span>on a phone, <em id="sum-touch">18 touches</em></span></div>
             <div class="me"><b>1 press</b><span>on <span lang="zh-CN">说话</span></span></div>
           </div>
-          <p class="sc-meter" id="sc-meter" aria-hidden="true"><span id="sc-count">Step 1 of 6</span><span id="sc-touches">0 touches</span></p>
+          <div class="sc-ctrl">
+            <p class="sc-meter" id="sc-meter" aria-hidden="true"><span id="sc-count">Step 1 of 6</span><span id="sc-touches">0 touches</span></p>
+            <button class="sc-btn" id="sc-skip" type="button" hidden>Skip ›</button>
+            <button class="sc-btn" id="sc-again" type="button" hidden>↻ Watch again</button>
+          </div>
         </div>
         <div class="sc-device" aria-hidden="true">
           <div class="ph" id="sc-phone">
@@ -1347,7 +1360,7 @@ figure { margin: 0; }
     chat: $("ph-chat"), cv: $("ch-v"), ring: $("ch-ring"), hold: $("ch-hold"), rec: $("ch-rec"), recT: $("rec-t"),
     waves: $("rec-waves").children, touch: $("ph-touch"), wtouch: $("sc-wtouch"), wbtn: $("sc-wbtn"), sent: $("sc-sent"),
     kicker: $("sc-kicker"), title: $("sc-title"), steps: $("sc-steps"), wsteps: $("sc-wsteps"), sum: $("sc-sum"),
-    count: $("sc-count"), touches: $("sc-touches"), meter: $("sc-meter"), sub: $("sc-sub")
+    count: $("sc-count"), touches: $("sc-touches"), meter: $("sc-meter"), sub: $("sc-sub"), skip: $("sc-skip"), again: $("sc-again")
   };
   var face = window.TJFace ? window.TJFace($("sc-face"), "gold") : null;
 
@@ -1403,6 +1416,18 @@ figure { margin: 0; }
   // ------------------------------------------------------------------ the timeline (fractions of the scroll)
   var S = { unlock: [0.04, 0.25], home: [0.25, 0.34], list: [0.34, 0.46], voice: [0.46, 0.53], hold: [0.53, 0.63], send: [0.63, 0.68],
             swap: [0.68, 0.73], watch: [0.73, 0.89], sum: [0.89, 1] };
+  // How long each stretch of the timeline takes to play, in seconds (intro, the six phone steps,
+  // the swap to the watch, the watch, the summary). Playback runs in real time, so the pace is the
+  // same however fast or slowly someone scrolls.
+  var PB = [0, 0.04, 0.25, 0.34, 0.46, 0.53, 0.63, 0.68, 0.73, 0.89, 1];
+  var DUR = [0.6, 4.6, 2.2, 2.6, 1.6, 4.2, 0.9, 1.0, 7.0, 0.8];
+  var TS = [0];
+  for (var di = 0; di < DUR.length; di++) TS.push(TS[di] + DUR[di]);
+  var TEND = TS[DUR.length], PHONE_END = TS[7];
+  function pAt(tau) {
+    for (var i = 0; i < DUR.length; i++) if (tau < TS[i + 1]) return PB[i] + (PB[i + 1] - PB[i]) * (tau - TS[i]) / DUR[i];
+    return 1;
+  }
   var WRONG = "190531", RIGHT = "190513";
   var tapsQ = [];  // unlock: when each digit is tapped (local q)
   for (var i = 0; i < 6; i++) tapsQ.push(0.2 + i * 0.045);
@@ -1531,7 +1556,7 @@ figure { margin: 0; }
         cls(el.chat, "voice", true);
         var rec = qD >= 0.15 ? 1 : 0;
         vis(el.rec, rec); cls(el.hold, "hit", rec);
-        text(el.recT, "rt", "0:0" + Math.min(4, 1 + Math.floor(seg(qD, 0.15, 0.95) * 4)));
+        text(el.recT, "rt", "0:0" + Math.min(4, 1 + Math.floor(Math.max(0, qD - 0.15) * DUR[5])));  // real seconds held
         vis(el.cv, 0);
         f = finger(holdPath, qD);
       } else {
@@ -1578,22 +1603,30 @@ figure { margin: 0; }
     face.draw({ t: t, dt: dt, cy: has ? 205 : 262, R: has ? 72 : 86, lvl: lvl, lis: lis, status: status, user: user, reply: reply });
   }
 
-  // ------------------------------------------------------------------ scroll -> progress, smoothed
-  var target = 0, shown = -1, running = false, inView = false, last = 0;
-  function measure() {
-    var r = track.getBoundingClientRect();
+  // ------------------------------------------------------------------ playback at a steady pace
+  // Scrolling only decides which part may play: once the stage is pinned the phone part plays,
+  // and scrolling on lets the watch part play. The animation itself always moves in real time,
+  // forwards at normal speed and backwards (when scrolling back up) 2.5 times as fast.
+  var tau = 0, inView = false, running = false, last = 0;
+  function zone(r) {  // -1: not pinned yet, 0: the phone part, 1: the watch part (or past the end)
+    if (r.top > 57) return -1;
     var stage = track.firstElementChild.getBoundingClientRect().height || window.innerHeight;
     var total = r.height - stage;
-    target = total > 0 ? clamp((56 - r.top) / total, 0, 1) : 0;
+    return total > 0 && (56 - r.top) / total >= 0.58 ? 1 : 0;
   }
+  function show(e, on) { if (e.hidden === on) e.hidden = !on; }
   function frame(ts) {
     var dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016;
     last = ts; t += dt;
-    measure();
-    if (shown < 0) shown = target;
-    shown += (target - shown) * Math.min(1, dt * 9);
-    if (Math.abs(target - shown) < 0.0004) shown = target;
-    render(shown);
+    var r = track.getBoundingClientRect(), z = zone(r);
+    if (z < 0 && r.top > window.innerHeight * 0.85) tau = 0;  // scrolled back up above it: start over next time
+    var target = z < 0 ? tau : z === 0 ? PHONE_END : TEND;
+    if (tau < target) tau = Math.min(target, tau + dt);
+    else if (tau > target) tau = Math.max(target, tau - dt * 2.5);
+    render(pAt(tau));
+    if (z === 0 && tau >= PHONE_END) text(el.sub, "s", "Keep scrolling to send the same message with 说话 ↓");
+    show(el.skip, z >= 0 && tau > 0.3 && tau < PHONE_END - 0.6);
+    show(el.again, tau >= TEND);
     // keep the bars of the recorder moving
     if (el.rec.style.visibility === "visible") {
       for (var i = 0; i < el.waves.length; i++) {
@@ -1604,11 +1637,18 @@ figure { margin: 0; }
     if (el.watch.style.visibility === "visible") drawFace(dt);
     if (inView) requestAnimationFrame(frame); else { running = false; last = 0; }
   }
+  el.skip.addEventListener("click", function () { tau = Math.max(tau, PHONE_END); });
+  el.again.addEventListener("click", function () { tau = 0; });
   new IntersectionObserver(function (es) {
     inView = es[0].isIntersecting;
+    if (!inView) {
+      // off screen: start from the beginning when they come back down, or show the end when they come back up
+      tau = es[0].boundingClientRect.top > 0 ? 0 : TEND;
+      render(pAt(tau));
+    }
     if (inView && !running) { running = true; requestAnimationFrame(frame); }
   }, { rootMargin: "100px 0px" }).observe(track);
-  measure(); shown = target; render(shown);
+  render(0);
 })();
 </script>
 
